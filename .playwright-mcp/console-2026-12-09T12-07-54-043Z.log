@@ -1,0 +1,21 @@
+[     440ms] [ERROR] Error: <svg> attribute viewBox: Unexpected end of attribute. Expected number, "0 0 24". @ http://localhost:3000/:1
+[     681ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[     732ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[     820ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/favicon.ico:1
+[    1617ms] [WARNING] Image with src "/assets/images/equipment/compressor-exploded.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  140110ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  141453ms] [LOG] [Fast Refresh] done in 1420ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  251617ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  251842ms] [LOG] [Fast Refresh] done in 303ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  285936ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  286367ms] [LOG] [Fast Refresh] done in 481ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  325603ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  325674ms] [LOG] [Fast Refresh] done in 118ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  375957ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  375984ms] [LOG] [Fast Refresh] done in 36ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  420690ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  420758ms] [LOG] [Fast Refresh] done in 109ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  433259ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  433282ms] [LOG] [Fast Refresh] done in 105ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  456087ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  456214ms] [LOG] [Fast Refresh] done in 234ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715

@@ -1,0 +1,610 @@
+{
+  "viewports": {
+    "390": {
+      "overflow": false,
+      "sections": [
+        {
+          "index": 0,
+          "label": "SHA CoolEase LTD refrigeration engineering",
+          "hasSectionSpace": false,
+          "paddingTop": "96px",
+          "paddingBottom": "24px",
+          "height": 1011
+        },
+        {
+          "index": 1,
+          "label": "Engineering exploration — Compressor sequence",
+          "hasSectionSpace": false,
+          "paddingTop": "0px",
+          "paddingBottom": "0px",
+          "height": 798
+        },
+        {
+          "index": 2,
+          "label": "services",
+          "hasSectionSpace": true,
+          "paddingTop": "48px",
+          "paddingBottom": "48px",
+          "height": 1317
+        },
+        {
+          "index": 3,
+          "label": "Equipment Showcase",
+          "hasSectionSpace": true,
+          "paddingTop": "48px",
+          "paddingBottom": "48px",
+          "height": 1721
+        },
+        {
+          "index": 4,
+          "label": "science-of-cooling",
+          "hasSectionSpace": false,
+          "paddingTop": "80px",
+          "paddingBottom": "80px",
+          "height": 1438
+        },
+        {
+          "index": 5,
+          "label": "About SHA CoolEase LTD",
+          "hasSectionSpace": true,
+          "paddingTop": "48px",
+          "paddingBottom": "48px",
+          "height": 1786
+        },
+        {
+          "index": 6,
+          "label": "Industries served",
+          "hasSectionSpace": false,
+          "paddingTop": "80px",
+          "paddingBottom": "80px",
+          "height": 1792
+        },
+        {
+          "index": 7,
+          "label": "Featured Engineering Briefs",
+          "hasSectionSpace": true,
+          "paddingTop": "48px",
+          "paddingBottom": "48px",
+          "height": 1031
+        },
+        {
+          "index": 8,
+          "label": "SECTION",
+          "hasSectionSpace": false,
+          "paddingTop": "80px",
+          "paddingBottom": "80px",
+          "height": 1509
+        },
+        {
+          "index": 9,
+          "label": "Energy Efficiency",
+          "hasSectionSpace": true,
+          "paddingTop": "48px",
+          "paddingBottom": "48px",
+          "height": 1630
+        },
+        {
+          "index": 10,
+          "label": "Maintenance and Support",
+          "hasSectionSpace": true,
+          "paddingTop": "48px",
+          "paddingBottom": "48px",
+          "height": 1089
+        },
+        {
+          "index": 11,
+          "label": "Request a Refrigeration Engineering Quote",
+          "hasSectionSpace": true,
+          "paddingTop": "48px",
+          "paddingBottom": "48px",
+          "height": 1296
+        }
+      ]
+    },
+    "768": {
+      "overflow": false,
+      "sections": [
+        {
+          "index": 0,
+          "label": "SHA CoolEase LTD refrigeration engineering",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "28px",
+          "height": 1089
+        },
+        {
+          "index": 1,
+          "label": "Engineering exploration — Compressor sequence",
+          "hasSectionSpace": false,
+          "paddingTop": "0px",
+          "paddingBottom": "0px",
+          "height": 820
+        },
+        {
+          "index": 2,
+          "label": "services",
+          "hasSectionSpace": true,
+          "paddingTop": "64px",
+          "paddingBottom": "64px",
+          "height": 1168
+        },
+        {
+          "index": 3,
+          "label": "Equipment Showcase",
+          "hasSectionSpace": true,
+          "paddingTop": "64px",
+          "paddingBottom": "64px",
+          "height": 1596
+        },
+        {
+          "index": 4,
+          "label": "science-of-cooling",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1504
+        },
+        {
+          "index": 5,
+          "label": "About SHA CoolEase LTD",
+          "hasSectionSpace": true,
+          "paddingTop": "64px",
+          "paddingBottom": "64px",
+          "height": 1276
+        },
+        {
+          "index": 6,
+          "label": "Industries served",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1736
+        },
+        {
+          "index": 7,
+          "label": "Featured Engineering Briefs",
+          "hasSectionSpace": true,
+          "paddingTop": "64px",
+          "paddingBottom": "64px",
+          "height": 1070
+        },
+        {
+          "index": 8,
+          "label": "SECTION",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1530
+        },
+        {
+          "index": 9,
+          "label": "Energy Efficiency",
+          "hasSectionSpace": true,
+          "paddingTop": "64px",
+          "paddingBottom": "64px",
+          "height": 1488
+        },
+        {
+          "index": 10,
+          "label": "Maintenance and Support",
+          "hasSectionSpace": true,
+          "paddingTop": "64px",
+          "paddingBottom": "64px",
+          "height": 1271
+        },
+        {
+          "index": 11,
+          "label": "Request a Refrigeration Engineering Quote",
+          "hasSectionSpace": true,
+          "paddingTop": "64px",
+          "paddingBottom": "64px",
+          "height": 1120
+        }
+      ]
+    },
+    "1024": {
+      "overflow": false,
+      "sections": [
+        {
+          "index": 0,
+          "label": "SHA CoolEase LTD refrigeration engineering",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "32px",
+          "height": 768
+        },
+        {
+          "index": 1,
+          "label": "Engineering exploration — Compressor sequence",
+          "hasSectionSpace": false,
+          "paddingTop": "0px",
+          "paddingBottom": "0px",
+          "height": 2919
+        },
+        {
+          "index": 2,
+          "label": "services",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1398
+        },
+        {
+          "index": 3,
+          "label": "Equipment Showcase",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1498
+        },
+        {
+          "index": 4,
+          "label": "science-of-cooling",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1054
+        },
+        {
+          "index": 5,
+          "label": "About SHA CoolEase LTD",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1045
+        },
+        {
+          "index": 6,
+          "label": "Industries served",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1212
+        },
+        {
+          "index": 7,
+          "label": "Featured Engineering Briefs",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1064
+        },
+        {
+          "index": 8,
+          "label": "SECTION",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1228
+        },
+        {
+          "index": 9,
+          "label": "Energy Efficiency",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1073
+        },
+        {
+          "index": 10,
+          "label": "Maintenance and Support",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 850
+        },
+        {
+          "index": 11,
+          "label": "Request a Refrigeration Engineering Quote",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 767
+        }
+      ]
+    },
+    "1280": {
+      "overflow": false,
+      "sections": [
+        {
+          "index": 0,
+          "label": "SHA CoolEase LTD refrigeration engineering",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "32px",
+          "height": 800
+        },
+        {
+          "index": 1,
+          "label": "Engineering exploration — Compressor sequence",
+          "hasSectionSpace": false,
+          "paddingTop": "0px",
+          "paddingBottom": "0px",
+          "height": 3041
+        },
+        {
+          "index": 2,
+          "label": "services",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1331
+        },
+        {
+          "index": 3,
+          "label": "Equipment Showcase",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1344
+        },
+        {
+          "index": 4,
+          "label": "science-of-cooling",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1136
+        },
+        {
+          "index": 5,
+          "label": "About SHA CoolEase LTD",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 985
+        },
+        {
+          "index": 6,
+          "label": "Industries served",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1329
+        },
+        {
+          "index": 7,
+          "label": "Featured Engineering Briefs",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1068
+        },
+        {
+          "index": 8,
+          "label": "SECTION",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1110
+        },
+        {
+          "index": 9,
+          "label": "Energy Efficiency",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1056
+        },
+        {
+          "index": 10,
+          "label": "Maintenance and Support",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 778
+        },
+        {
+          "index": 11,
+          "label": "Request a Refrigeration Engineering Quote",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 759
+        }
+      ]
+    },
+    "1440": {
+      "overflow": false,
+      "sections": [
+        {
+          "index": 0,
+          "label": "SHA CoolEase LTD refrigeration engineering",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "32px",
+          "height": 900
+        },
+        {
+          "index": 1,
+          "label": "Engineering exploration — Compressor sequence",
+          "hasSectionSpace": false,
+          "paddingTop": "0px",
+          "paddingBottom": "0px",
+          "height": 3421
+        },
+        {
+          "index": 2,
+          "label": "services",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1278
+        },
+        {
+          "index": 3,
+          "label": "Equipment Showcase",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1363
+        },
+        {
+          "index": 4,
+          "label": "science-of-cooling",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1207
+        },
+        {
+          "index": 5,
+          "label": "About SHA CoolEase LTD",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 918
+        },
+        {
+          "index": 6,
+          "label": "Industries served",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1389
+        },
+        {
+          "index": 7,
+          "label": "Featured Engineering Briefs",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1072
+        },
+        {
+          "index": 8,
+          "label": "SECTION",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1122
+        },
+        {
+          "index": 9,
+          "label": "Energy Efficiency",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1031
+        },
+        {
+          "index": 10,
+          "label": "Maintenance and Support",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 790
+        },
+        {
+          "index": 11,
+          "label": "Request a Refrigeration Engineering Quote",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 771
+        }
+      ]
+    },
+    "1920": {
+      "overflow": false,
+      "sections": [
+        {
+          "index": 0,
+          "label": "SHA CoolEase LTD refrigeration engineering",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "32px",
+          "height": 1080
+        },
+        {
+          "index": 1,
+          "label": "Engineering exploration — Compressor sequence",
+          "hasSectionSpace": false,
+          "paddingTop": "0px",
+          "paddingBottom": "0px",
+          "height": 4105
+        },
+        {
+          "index": 2,
+          "label": "services",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1312
+        },
+        {
+          "index": 3,
+          "label": "Equipment Showcase",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1413
+        },
+        {
+          "index": 4,
+          "label": "science-of-cooling",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1219
+        },
+        {
+          "index": 5,
+          "label": "About SHA CoolEase LTD",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 981
+        },
+        {
+          "index": 6,
+          "label": "Industries served",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1401
+        },
+        {
+          "index": 7,
+          "label": "Featured Engineering Briefs",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1073
+        },
+        {
+          "index": 8,
+          "label": "SECTION",
+          "hasSectionSpace": false,
+          "paddingTop": "112px",
+          "paddingBottom": "112px",
+          "height": 1133
+        },
+        {
+          "index": 9,
+          "label": "Energy Efficiency",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 1047
+        },
+        {
+          "index": 10,
+          "label": "Maintenance and Support",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 801
+        },
+        {
+          "index": 11,
+          "label": "Request a Refrigeration Engineering Quote",
+          "hasSectionSpace": true,
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "height": 782
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+[     404ms] missing ) after argument list
+[     421ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4179/favicon.ico:1
+[    9620ms] missing ) after argument list

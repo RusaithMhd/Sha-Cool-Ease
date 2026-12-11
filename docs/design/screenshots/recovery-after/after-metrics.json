@@ -1,0 +1,645 @@
+{
+  "routeResults": {
+    "404": {
+      "path": "/non-existent-route-404",
+      "status": 404,
+      "h1FontSize": "48.96px",
+      "h1Left": 425,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "home": {
+      "path": "/",
+      "status": 200,
+      "h1FontSize": "79.2px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 16,
+      "brokenImgs": []
+    },
+    "about": {
+      "path": "/about",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "services": {
+      "path": "/services",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "service-commercial": {
+      "path": "/services/commercial-refrigeration",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "service-industrial": {
+      "path": "/services/industrial-refrigeration",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "service-cold-room": {
+      "path": "/services/cold-room-solutions",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "service-installation": {
+      "path": "/services/installation",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "service-maintenance": {
+      "path": "/services/maintenance",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "service-energy": {
+      "path": "/services/energy-efficiency",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "industries": {
+      "path": "/industries",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "projects": {
+      "path": "/projects",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 5,
+      "brokenImgs": []
+    },
+    "project-skid": {
+      "path": "/projects/chilled-process-skid-brief",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 5,
+      "brokenImgs": []
+    },
+    "project-rack": {
+      "path": "/projects/multi-rack-cold-storage-brief",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 5,
+      "brokenImgs": []
+    },
+    "project-monoblock": {
+      "path": "/projects/modular-cold-room-monoblock-brief",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 4,
+      "brokenImgs": []
+    },
+    "insights": {
+      "path": "/insights",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 5,
+      "brokenImgs": []
+    },
+    "insight-superheat": {
+      "path": "/insights/superheat-and-compressor-longevity",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "insight-fouling": {
+      "path": "/insights/condenser-fouling-and-head-pressure",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "insight-envelope": {
+      "path": "/insights/cold-room-envelope-integrity",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 3,
+      "brokenImgs": []
+    },
+    "careers": {
+      "path": "/careers",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 2,
+      "brokenImgs": []
+    },
+    "contact": {
+      "path": "/contact",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 2,
+      "brokenImgs": []
+    },
+    "quote": {
+      "path": "/request-a-quote",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 2,
+      "brokenImgs": []
+    },
+    "privacy": {
+      "path": "/privacy-policy",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 2,
+      "brokenImgs": []
+    },
+    "cookie": {
+      "path": "/cookie-policy",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 2,
+      "brokenImgs": []
+    },
+    "terms": {
+      "path": "/terms",
+      "status": 200,
+      "h1FontSize": "60.48px",
+      "h1Left": 58,
+      "navLeft": 0,
+      "navPaddingLeft": "57.6px",
+      "bodyBg": "rgb(9, 13, 18)",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "imgCount": 2,
+      "brokenImgs": []
+    }
+  },
+  "responsiveResults": {
+    "2560px": {
+      "/": {
+        "overflow": false,
+        "scrollWidth": 2560,
+        "innerWidth": 2560,
+        "h1FontSize": "92px",
+        "h1Left": 624
+      },
+      "/services": {
+        "overflow": false,
+        "scrollWidth": 2560,
+        "innerWidth": 2560,
+        "h1FontSize": "68px",
+        "h1Left": 624
+      },
+      "/contact": {
+        "overflow": false,
+        "scrollWidth": 2560,
+        "innerWidth": 2560,
+        "h1FontSize": "68px",
+        "h1Left": 624
+      },
+      "/request-a-quote": {
+        "overflow": false,
+        "scrollWidth": 2560,
+        "innerWidth": 2560,
+        "h1FontSize": "68px",
+        "h1Left": 624
+      }
+    },
+    "1920px": {
+      "/": {
+        "overflow": false,
+        "scrollWidth": 1920,
+        "innerWidth": 1920,
+        "h1FontSize": "92px",
+        "h1Left": 304
+      },
+      "/services": {
+        "overflow": false,
+        "scrollWidth": 1920,
+        "innerWidth": 1920,
+        "h1FontSize": "68px",
+        "h1Left": 304
+      },
+      "/contact": {
+        "overflow": false,
+        "scrollWidth": 1920,
+        "innerWidth": 1920,
+        "h1FontSize": "68px",
+        "h1Left": 304
+      },
+      "/request-a-quote": {
+        "overflow": false,
+        "scrollWidth": 1920,
+        "innerWidth": 1920,
+        "h1FontSize": "68px",
+        "h1Left": 304
+      }
+    },
+    "1440px": {
+      "/": {
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "h1FontSize": "79.2px",
+        "h1Left": 58
+      },
+      "/services": {
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "h1FontSize": "60.48px",
+        "h1Left": 58
+      },
+      "/contact": {
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "h1FontSize": "60.48px",
+        "h1Left": 58
+      },
+      "/request-a-quote": {
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "h1FontSize": "60.48px",
+        "h1Left": 58
+      }
+    },
+    "1280px": {
+      "/": {
+        "overflow": false,
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "h1FontSize": "70.4px",
+        "h1Left": 51
+      },
+      "/services": {
+        "overflow": false,
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "h1FontSize": "53.76px",
+        "h1Left": 51
+      },
+      "/contact": {
+        "overflow": false,
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "h1FontSize": "53.76px",
+        "h1Left": 51
+      },
+      "/request-a-quote": {
+        "overflow": false,
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "h1FontSize": "53.76px",
+        "h1Left": 51
+      }
+    },
+    "1024px": {
+      "/": {
+        "overflow": false,
+        "scrollWidth": 1024,
+        "innerWidth": 1024,
+        "h1FontSize": "56.32px",
+        "h1Left": 41
+      },
+      "/services": {
+        "overflow": false,
+        "scrollWidth": 1024,
+        "innerWidth": 1024,
+        "h1FontSize": "43.008px",
+        "h1Left": 41
+      },
+      "/contact": {
+        "overflow": false,
+        "scrollWidth": 1024,
+        "innerWidth": 1024,
+        "h1FontSize": "43.008px",
+        "h1Left": 41
+      },
+      "/request-a-quote": {
+        "overflow": false,
+        "scrollWidth": 1024,
+        "innerWidth": 1024,
+        "h1FontSize": "43.008px",
+        "h1Left": 41
+      }
+    },
+    "768px": {
+      "/": {
+        "overflow": false,
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "h1FontSize": "44px",
+        "h1Left": 31
+      },
+      "/services": {
+        "overflow": false,
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "h1FontSize": "36px",
+        "h1Left": 31
+      },
+      "/contact": {
+        "overflow": false,
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "h1FontSize": "36px",
+        "h1Left": 31
+      },
+      "/request-a-quote": {
+        "overflow": false,
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "h1FontSize": "36px",
+        "h1Left": 31
+      }
+    },
+    "430px": {
+      "/": {
+        "overflow": false,
+        "scrollWidth": 430,
+        "innerWidth": 430,
+        "h1FontSize": "44px",
+        "h1Left": 20
+      },
+      "/services": {
+        "overflow": false,
+        "scrollWidth": 430,
+        "innerWidth": 430,
+        "h1FontSize": "36px",
+        "h1Left": 20
+      },
+      "/contact": {
+        "overflow": false,
+        "scrollWidth": 430,
+        "innerWidth": 430,
+        "h1FontSize": "36px",
+        "h1Left": 20
+      },
+      "/request-a-quote": {
+        "overflow": false,
+        "scrollWidth": 430,
+        "innerWidth": 430,
+        "h1FontSize": "36px",
+        "h1Left": 20
+      }
+    },
+    "390px": {
+      "/": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "h1FontSize": "44px",
+        "h1Left": 20
+      },
+      "/services": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "h1FontSize": "36px",
+        "h1Left": 20
+      },
+      "/contact": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "h1FontSize": "36px",
+        "h1Left": 20
+      },
+      "/request-a-quote": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "h1FontSize": "36px",
+        "h1Left": 20
+      }
+    },
+    "360px": {
+      "/": {
+        "overflow": false,
+        "scrollWidth": 360,
+        "innerWidth": 360,
+        "h1FontSize": "44px",
+        "h1Left": 20
+      },
+      "/services": {
+        "overflow": false,
+        "scrollWidth": 360,
+        "innerWidth": 360,
+        "h1FontSize": "36px",
+        "h1Left": 20
+      },
+      "/contact": {
+        "overflow": false,
+        "scrollWidth": 360,
+        "innerWidth": 360,
+        "h1FontSize": "36px",
+        "h1Left": 20
+      },
+      "/request-a-quote": {
+        "overflow": false,
+        "scrollWidth": 360,
+        "innerWidth": 360,
+        "h1FontSize": "36px",
+        "h1Left": 20
+      }
+    }
+  },
+  "functional": {
+    "heroHotspotInteractive": true,
+    "mobileMenuVisible": true,
+    "quoteFormStep2Reached": true
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "failedRequests": [
+    "http://127.0.0.1:3102/assets/sequences/compressor-mobile/frame-0141.webp (net::ERR_ABORTED)",
+    "http://127.0.0.1:3102/assets/sequences/compressor-mobile/frame-0142.webp (net::ERR_ABORTED)",
+    "http://127.0.0.1:3102/assets/sequences/compressor-mobile/frame-0143.webp (net::ERR_ABORTED)",
+    "http://127.0.0.1:3102/assets/sequences/compressor-mobile/frame-0144.webp (net::ERR_ABORTED)",
+    "http://127.0.0.1:3102/assets/sequences/compressor-mobile/frame-0145.webp (net::ERR_ABORTED)",
+    "http://127.0.0.1:3102/assets/sequences/compressor-mobile/frame-0146.webp (net::ERR_ABORTED)",
+    "http://127.0.0.1:3102/assets/sequences/compressor-mobile/frame-0147.webp (net::ERR_ABORTED)",
+    "http://127.0.0.1:3102/assets/sequences/compressor-mobile/frame-0148.webp (net::ERR_ABORTED)",
+    "http://127.0.0.1:3102/assets/sequences/compressor-mobile/frame-0149.webp (net::ERR_ABORTED)"
+  ]
+}

@@ -1,0 +1,345 @@
+- generic [ref=f4e2]:
+  - navigation [ref=f4e3]:
+    - link "Overview" [ref=f4e4] [cursor=pointer]:
+      - /url: "#overview"
+    - link "Findings" [ref=f4e5] [cursor=pointer]:
+      - /url: "#findings"
+    - link "Coverage" [ref=f4e6] [cursor=pointer]:
+      - /url: "#coverage"
+    - link "Plan" [ref=f4e7] [cursor=pointer]:
+      - /url: "#plan"
+    - link "Inventory" [ref=f4e8] [cursor=pointer]:
+      - /url: "#inventory"
+    - link "Duplicates" [ref=f4e9] [cursor=pointer]:
+      - /url: "#duplicates"
+    - link "Captures" [ref=f4e10] [cursor=pointer]:
+      - /url: "#captures"
+    - link "Approval" [ref=f4e11] [cursor=pointer]:
+      - /url: "#approval"
+  - main [ref=f4e12]:
+    - generic [ref=f4e13]:
+      - generic [ref=f4e14]: Visual systems review / 01 — 08
+      - heading "Comprehensive visual asset audit & replacement plan" [level=1] [ref=f4e15]
+      - paragraph [ref=f4e16]: A route-by-route review of image subject fit, technical health, repeated assets and opportunities for a more credible industrial refrigeration story.
+      - generic [ref=f4e17]: "Brand and scope: This workspace’s live project is branded SHA COOLEASE LTD, while the supplied report brief names COLDCO. The requested COLDCO report title is retained here, with the actual project branding recorded. No website source files or assets were changed."
+      - generic [ref=f4e18]:
+        - generic [ref=f4e19]:
+          - generic [ref=f4e20]: "483"
+          - text: Raster files audited
+        - generic [ref=f4e21]:
+          - generic [ref=f4e22]: "25"
+          - text: Routes checked
+        - generic [ref=f4e23]:
+          - generic [ref=f4e24]: "70"
+          - text: Distinct placements/states
+        - generic [ref=f4e25]:
+          - generic [ref=f4e26]: "20"
+          - text: Replacement concepts
+    - generic [ref=f4e27]:
+      - generic [ref=f4e28]:
+        - generic [ref=f4e29]:
+          - generic [ref=f4e30]:
+            - generic [ref=f4e31]: 01 / Executive summary
+            - heading "Strong technical material; uneven context." [level=2] [ref=f4e32]
+          - paragraph [ref=f4e33]: The library leans toward product renders and equipment macros. Most are sharp and stylistically consistent, while several service, component and editorial placements show an adjacent subject instead of the thing being described.
+        - generic [ref=f4e34]: Coverage includes 24 public routes plus the custom 404, 62 route sections plus the 404 view, interactive service and industry states, a 3D sequence canvas slot, and browser captures. All thumbnails, screenshots, styles and report interactions are embedded for offline use.
+        - generic [ref=f4e35]:
+          - generic [ref=f4e36]:
+            - generic [ref=f4e37]: 338 MB
+            - text: Raster storage
+          - generic [ref=f4e38]:
+            - generic [ref=f4e39]: "473"
+            - text: Unique SHA-256 files
+          - generic [ref=f4e40]:
+            - generic [ref=f4e41]: "9"
+            - text: Exact duplicate groups
+          - generic [ref=f4e42]:
+            - generic [ref=f4e43]: "6"
+            - text: Similar candidate clusters
+        - paragraph [ref=f4e44]: "Method: exact SHA-256 comparison, 64-bit perceptual hash candidates reviewed visually, dimensions/format/size checks, source-reference indexing, rendered route inspection and interactive selector states. Candidate similarity is not proof that two files are interchangeable."
+      - generic [ref=f4e45]:
+        - generic [ref=f4e46]:
+          - generic [ref=f4e47]:
+            - generic [ref=f4e48]: 02 / Findings
+            - heading "Subject accuracy is the main opportunity" [level=2] [ref=f4e49]
+          - paragraph [ref=f4e50]: Priority reflects visible mismatch and the likelihood that it affects buyer understanding.
+        - generic [ref=f4e51]:
+          - article [ref=f4e52]:
+            - generic [ref=f4e53]: P1 · CORRECT FIRST
+            - heading "Component accuracy" [level=3] [ref=f4e54]
+            - paragraph [ref=f4e55]: Evaporators reuse a condenser view; expansion valves show compressor internals; controls use generic plant imagery.
+          - article [ref=f4e56]:
+            - generic [ref=f4e57]: P1 · CORRECT FIRST
+            - heading "Industry context" [level=3] [ref=f4e58]
+            - paragraph [ref=f4e59]: Retail, hospitality, healthcare and logistics selectors use product or generic plant-room images.
+          - article [ref=f4e60]:
+            - generic [ref=f4e61]: P1 · CORRECT FIRST
+            - heading "Editorial relevance" [level=3] [ref=f4e62]
+            - paragraph [ref=f4e63]: Condenser-fouling insight uses stator imagery; cold-room-envelope content uses a refrigeration skid.
+          - article [ref=f4e64]:
+            - generic [ref=f4e65]: P2 · IMPROVE
+            - heading "Show service activity" [level=3] [ref=f4e66]
+            - paragraph [ref=f4e67]: Consultation, commissioning and maintenance currently rely on equipment close-ups instead of the work being done.
+          - article [ref=f4e68]:
+            - generic [ref=f4e69]: P2 · IMPROVE
+            - heading "Separate concepts from evidence" [level=3] [ref=f4e70]
+            - paragraph [ref=f4e71]: Project imagery is marked illustrative in the site. Keep that distinction visible until verified case photography is available.
+          - article [ref=f4e72]:
+            - generic [ref=f4e73]: P3 · OPTIONAL
+            - heading "Technical clarity review" [level=3] [ref=f4e74]
+            - paragraph [ref=f4e75]:
+              - code [ref=f4e76]: expansion-valve-macro-raw.png
+              - text: is unused and visually ambiguous. Request an engineer’s assessment before assigning it to a technical page.
+      - generic [ref=f4e77]:
+        - generic [ref=f4e78]:
+          - generic [ref=f4e79]:
+            - generic [ref=f4e80]: 03 / Coverage
+            - heading "Routes and inspected sections" [level=2] [ref=f4e81]
+          - paragraph [ref=f4e82]: The placement total counts distinct image/source combinations across base routes and interaction states. Animation frames are grouped as a single sequence experience.
+        - table [ref=f4e84]:
+          - rowgroup [ref=f4e85]:
+            - row [ref=f4e86]:
+              - columnheader "Route" [ref=f4e87]
+              - columnheader "Page title" [ref=f4e88]
+              - columnheader "Sections" [ref=f4e89]
+              - columnheader "HTTP" [ref=f4e90]
+          - rowgroup [ref=f4e91]:
+            - row [ref=f4e92]:
+              - cell [ref=f4e93]:
+                - code [ref=f4e94]: /
+              - cell "Engineering Below Zero — Commercial & Industrial Refrigeration UK" [ref=f4e95]
+              - cell "12" [ref=f4e96]
+              - cell "200" [ref=f4e97]
+            - row [ref=f4e98]:
+              - cell [ref=f4e99]:
+                - code [ref=f4e100]: /about
+              - cell "About Shacoolease — UK Refrigeration Engineering | SHACOOLEASE" [ref=f4e101]
+              - cell "2" [ref=f4e102]
+              - cell "200" [ref=f4e103]
+            - row [ref=f4e104]:
+              - cell [ref=f4e105]:
+                - code [ref=f4e106]: /services
+              - cell "Refrigeration Services — Commercial & Industrial UK | SHACOOLEASE" [ref=f4e107]
+              - cell "2" [ref=f4e108]
+              - cell "200" [ref=f4e109]
+            - row [ref=f4e110]:
+              - cell [ref=f4e111]:
+                - code [ref=f4e112]: /services/commercial-refrigeration
+              - cell "Commercial Refrigeration — UK Engineering Services | SHACOOLEASE" [ref=f4e113]
+              - cell "2" [ref=f4e114]
+              - cell "200" [ref=f4e115]
+            - row [ref=f4e116]:
+              - cell [ref=f4e117]:
+                - code [ref=f4e118]: /services/industrial-refrigeration
+              - cell "Industrial Refrigeration — UK Engineering Services | SHACOOLEASE" [ref=f4e119]
+              - cell "2" [ref=f4e120]
+              - cell "200" [ref=f4e121]
+            - row [ref=f4e122]:
+              - cell [ref=f4e123]:
+                - code [ref=f4e124]: /services/cold-room-solutions
+              - cell "Cold Room Solutions — UK Engineering Services | SHACOOLEASE" [ref=f4e125]
+              - cell "2" [ref=f4e126]
+              - cell "200" [ref=f4e127]
+            - row [ref=f4e128]:
+              - cell [ref=f4e129]:
+                - code [ref=f4e130]: /services/installation
+              - cell "Installation and Commissioning — UK Engineering Services | SHACOOLEASE" [ref=f4e131]
+              - cell "2" [ref=f4e132]
+              - cell "200" [ref=f4e133]
+            - row [ref=f4e134]:
+              - cell [ref=f4e135]:
+                - code [ref=f4e136]: /services/maintenance
+              - cell "Service and Maintenance — UK Engineering Services | SHACOOLEASE" [ref=f4e137]
+              - cell "2" [ref=f4e138]
+              - cell "200" [ref=f4e139]
+            - row [ref=f4e140]:
+              - cell [ref=f4e141]:
+                - code [ref=f4e142]: /services/energy-efficiency
+              - cell "Energy Efficiency — UK Engineering Services | SHACOOLEASE" [ref=f4e143]
+              - cell "2" [ref=f4e144]
+              - cell "200" [ref=f4e145]
+            - row [ref=f4e146]:
+              - cell [ref=f4e147]:
+                - code [ref=f4e148]: /industries
+              - cell "Industries Served — Commercial & Industrial Sectors UK | SHACOOLEASE" [ref=f4e149]
+              - cell "2" [ref=f4e150]
+              - cell "200" [ref=f4e151]
+            - row [ref=f4e152]:
+              - cell [ref=f4e153]:
+                - code [ref=f4e154]: /projects
+              - cell "Project Briefs — Refrigeration Engineering Portfolio | SHACOOLEASE" [ref=f4e155]
+              - cell "2" [ref=f4e156]
+              - cell "200" [ref=f4e157]
+            - row [ref=f4e158]:
+              - cell [ref=f4e159]:
+                - code [ref=f4e160]: /projects/chilled-process-skid-brief
+              - cell "Dual-Stage Process Chiller Skid — Engineering Brief | SHACOOLEASE" [ref=f4e161]
+              - cell "2" [ref=f4e162]
+              - cell "200" [ref=f4e163]
+            - row [ref=f4e164]:
+              - cell [ref=f4e165]:
+                - code [ref=f4e166]: /projects/multi-rack-cold-storage-brief
+              - cell "Multi-Zone Cold Storage Plant — Engineering Brief | SHACOOLEASE" [ref=f4e167]
+              - cell "2" [ref=f4e168]
+              - cell "200" [ref=f4e169]
+            - row [ref=f4e170]:
+              - cell [ref=f4e171]:
+                - code [ref=f4e172]: /projects/modular-cold-room-monoblock-brief
+              - cell "Modular Chiller & Freezer Suite — Engineering Brief | SHACOOLEASE" [ref=f4e173]
+              - cell "2" [ref=f4e174]
+              - cell "200" [ref=f4e175]
+            - row [ref=f4e176]:
+              - cell [ref=f4e177]:
+                - code [ref=f4e178]: /insights
+              - cell "Engineering Insights — Technical Notes | SHACOOLEASE" [ref=f4e179]
+              - cell "2" [ref=f4e180]
+              - cell "200" [ref=f4e181]
+            - row [ref=f4e182]:
+              - cell [ref=f4e183]:
+                - code [ref=f4e184]: /insights/superheat-and-compressor-longevity
+              - cell "Why Stable Superheat Protects Compressor Bearings and Valves | SHACOOLEASE" [ref=f4e185]
+              - cell "4" [ref=f4e186]
+              - cell "200" [ref=f4e187]
+            - row [ref=f4e188]:
+              - cell [ref=f4e189]:
+                - code [ref=f4e190]: /insights/condenser-fouling-and-head-pressure
+              - cell "Condenser Heat Rejection & Head-Pressure Discipline | SHACOOLEASE" [ref=f4e191]
+              - cell "3" [ref=f4e192]
+              - cell "200" [ref=f4e193]
+            - row [ref=f4e194]:
+              - cell [ref=f4e195]:
+                - code [ref=f4e196]: /insights/cold-room-envelope-integrity
+              - cell "Vapour Barriers, Door Discipline & Thermal Envelope Design | SHACOOLEASE" [ref=f4e197]
+              - cell "3" [ref=f4e198]
+              - cell "200" [ref=f4e199]
+            - row [ref=f4e200]:
+              - cell [ref=f4e201]:
+                - code [ref=f4e202]: /careers
+              - cell "Careers — Refrigeration Engineers & Technicians UK | SHACOOLEASE" [ref=f4e203]
+              - cell "2" [ref=f4e204]
+              - cell "200" [ref=f4e205]
+            - row [ref=f4e206]:
+              - cell [ref=f4e207]:
+                - code [ref=f4e208]: /contact
+              - cell "Contact Shacoolease — UK Refrigeration Engineering | SHACOOLEASE" [ref=f4e209]
+              - cell "2" [ref=f4e210]
+              - cell "200" [ref=f4e211]
+            - row [ref=f4e212]:
+              - cell [ref=f4e213]:
+                - code [ref=f4e214]: /request-a-quote
+              - cell "Request a Quote — Refrigeration Engineering UK | SHACOOLEASE" [ref=f4e215]
+              - cell "2" [ref=f4e216]
+              - cell "200" [ref=f4e217]
+            - row [ref=f4e218]:
+              - cell [ref=f4e219]:
+                - code [ref=f4e220]: /privacy-policy
+              - cell "Privacy Policy (Draft) | SHACOOLEASE" [ref=f4e221]
+              - cell "2" [ref=f4e222]
+              - cell "200" [ref=f4e223]
+            - row [ref=f4e224]:
+              - cell [ref=f4e225]:
+                - code [ref=f4e226]: /cookie-policy
+              - cell "Cookie Policy (Draft) | SHACOOLEASE" [ref=f4e227]
+              - cell "2" [ref=f4e228]
+              - cell "200" [ref=f4e229]
+            - row [ref=f4e230]:
+              - cell [ref=f4e231]:
+                - code [ref=f4e232]: /terms
+              - cell "Terms & Conditions (Draft) | SHACOOLEASE" [ref=f4e233]
+              - cell "2" [ref=f4e234]
+              - cell "200" [ref=f4e235]
+            - row [ref=f4e236]:
+              - cell [ref=f4e237]:
+                - code [ref=f4e238]: /not-found
+              - cell "Custom 404" [ref=f4e239]
+              - cell "1" [ref=f4e240]
+              - cell "200" [ref=f4e241]
+        - paragraph [ref=f4e242]: 25 pages = 24 public routes + custom 404. 63 sections = 62 route sections + 404. 70 visual placements include interactive choices and one sequence canvas slot; sequence frames are not counted individually. Text-only and legal sections were reviewed for intentional absence of imagery.
+      - generic [ref=f4e243]:
+        - generic [ref=f4e244]:
+          - generic [ref=f4e245]:
+            - generic [ref=f4e246]: 04 / Replacement plan
+            - heading "20 focused image briefs" [level=2] [ref=f4e247]
+          - paragraph [ref=f4e248]: Briefs only; no imagery was generated, downloaded or installed. Use the approval controls to shortlist concepts.
+        - generic [ref=f4e249]:
+          - combobox [ref=f4e250]:
+            - option "All priorities" [selected]
+            - option "P1"
+            - option "P2"
+            - option "P3"
+          - textbox "Search placement, subject or current image…" [ref=f4e251]
+          - button "Print / save PDF" [ref=f4e252] [cursor=pointer]
+        - generic [ref=f4e253]: Use authentic photography for real client sites, engineers and case studies. Keep generated concepts clearly illustrative; do not imply real installations, customers, performance claims or certifications.
+      - generic [ref=f4e254]:
+        - generic [ref=f4e255]:
+          - generic [ref=f4e256]:
+            - generic [ref=f4e257]: 05 / Technical inventory
+            - heading "All 483 raster files" [level=2] [ref=f4e258]
+          - paragraph [ref=f4e259]: Search and filter the offline image inventory. Exact hashes, sizes, dimensions and source references are preserved with each item.
+        - generic [ref=f4e260]:
+          - textbox "Search path, filename or page reference…" [ref=f4e261]
+          - combobox [ref=f4e262]:
+            - option "All statuses" [selected]
+            - option "RETAIN"
+            - option "REVIEW"
+            - option "DUPLICATE"
+            - option "TECH REVIEW"
+            - option "SEQUENCE"
+          - combobox [ref=f4e263]:
+            - option "All duplicate groups" [selected]
+          - combobox [ref=f4e264]:
+            - option "All formats" [selected]
+            - option "WEBP"
+            - option "PNG"
+      - generic [ref=f4e265]:
+        - generic [ref=f4e266]:
+          - generic [ref=f4e267]:
+            - generic [ref=f4e268]: 06 / Reuse and similarity
+            - heading "Exact matches and look-alike families" [level=2] [ref=f4e269]
+          - paragraph [ref=f4e270]: Deduplicate after references have been checked. Similarity clusters are candidates for human review, not automatic removal.
+        - heading "Exact SHA-256 matches" [level=3] [ref=f4e271]
+        - heading "Perceptually similar candidates" [level=3] [ref=f4e272]
+        - paragraph [ref=f4e273]: Nine exact groups contain 19 file records; removing repeats would affect 10 redundant copies. Sequence frames are excluded from near-similarity candidates.
+      - generic [ref=f4e275]:
+        - generic [ref=f4e276]:
+          - generic [ref=f4e277]: 07 / Browser evidence
+          - heading "Route section captures" [level=2] [ref=f4e278]
+        - paragraph [ref=f4e279]: Desktop section screenshots and selected mobile, footer and 404 views captured from the inspected site.
+      - generic [ref=f4e280]:
+        - generic [ref=f4e281]:
+          - generic [ref=f4e282]:
+            - generic [ref=f4e283]: 08 / Approval workflow
+            - heading "Approve concepts before production" [level=2] [ref=f4e284]
+          - paragraph [ref=f4e285]: Approval state is stored only in this browser and this report. It does not alter site files or send information anywhere.
+        - generic [ref=f4e286]:
+          - text: 0 of 20 concepts approved
+          - paragraph [ref=f4e288]: Approval covers the prompt for production consideration, not publishing an image or presenting generated art as documentary evidence.
+        - table [ref=f4e290]:
+          - rowgroup [ref=f4e291]:
+            - row [ref=f4e292]:
+              - columnheader "Stage" [ref=f4e293]
+              - columnheader "State" [ref=f4e294]
+              - columnheader "Next gate" [ref=f4e295]
+          - rowgroup [ref=f4e296]:
+            - row [ref=f4e297]:
+              - cell "Visual audit" [ref=f4e298]
+              - cell "Complete" [ref=f4e299]
+              - cell "483 files, routes and mismatch review captured" [ref=f4e300]
+            - row [ref=f4e301]:
+              - cell "Concept approval" [ref=f4e302]
+              - cell "In review" [ref=f4e303]
+              - cell "Approve image briefs above" [ref=f4e304]
+            - row [ref=f4e305]:
+              - cell "Production" [ref=f4e306]
+              - cell "Not started" [ref=f4e307]
+              - cell "Generate or commission approved concepts" [ref=f4e308]
+            - row [ref=f4e309]:
+              - cell "Technical / brand review" [ref=f4e310]
+              - cell "Not started" [ref=f4e311]
+              - cell "Verify subject accuracy, rights and brand fit" [ref=f4e312]
+            - row [ref=f4e313]:
+              - cell "Integration" [ref=f4e314]
+              - cell "Not started" [ref=f4e315]
+              - cell "Check crop, alt text, responsive layout and performance" [ref=f4e316]
+        - paragraph [ref=f4e317]: At report creation no website source, public asset, animation or interaction had been modified. No replacement images were generated.
+      - generic [ref=f4e318]: "COLDCO visual audit · Current workspace brand: SHA COOLEASE LTD · Standalone HTML report; no external dependencies."

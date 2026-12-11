@@ -1,0 +1,527 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e3]:
+    - navigation "Primary navigation" [ref=e5]:
+      - link "Shacoolease Home" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e8]: SHACOOLEASE
+      - button "Open menu" [ref=e10]
+  - main [ref=e12]:
+    - region "Hero — Engineering Below Zero" [ref=e13]:
+      - generic:
+        - img "Shacoolease industrial refrigeration screw compressor assembly in charcoal studio lighting"
+      - generic [ref=e15]:
+        - generic [ref=e16]: Commercial & industrial refrigeration
+        - generic [ref=e17]: UNITED KINGDOM
+      - generic [ref=e20]:
+        - heading "Engineering below zero." [level=1] [ref=e21]: Engineeringbelow zero.
+        - paragraph [ref=e22]: Refrigeration solutions designed around your operational needs, from installation to ongoing maintenance.
+        - generic [ref=e23]:
+          - link "Explore our services" [ref=e24] [cursor=pointer]:
+            - /url: "#compressor-experience"
+          - link "Request a quote" [ref=e29] [cursor=pointer]:
+            - /url: /request-a-quote
+      - link "Discover our engineering" [ref=e36] [cursor=pointer]:
+        - /url: "#compressor-experience"
+    - region "Industrial refrigeration engineering experience" [ref=e40]:
+      - generic [ref=e41]:
+        - generic [ref=e42]: The engineering experience
+        - button "Skip to services section" [ref=e43]: Skip experience
+      - generic [ref=e46]:
+        - generic [ref=e48]:
+          - paragraph [ref=e49]: Chapter 01 — Assembly
+          - heading "Precision from within" [level=2] [ref=e50]
+          - paragraph [ref=e51]: A refrigeration system brings mechanical and thermal components together to move heat from one environment to another.
+        - img "Industrial refrigeration compressor animation" [ref=e53]
+      - generic [ref=e57]:
+        - button "Previous chapter" [disabled]
+        - generic [ref=e58]:
+          - button "Go to Assembly chapter" [ref=e59]:
+            - generic [ref=e60]: Assembly
+          - button "Go to Compression chapter" [ref=e63]:
+            - generic [ref=e64]: Compression
+          - button "Go to Internals chapter" [ref=e66]:
+            - generic [ref=e67]: Internals
+          - button "Go to Integration chapter" [ref=e69]:
+            - generic [ref=e70]: Integration
+        - generic [ref=e72]: 01 / 04
+        - button "Next chapter" [ref=e73]
+    - region "Engineering Services" [ref=e76]:
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - paragraph [ref=e80]: 02 / ENGINEERING DISCIPLINES
+            - heading "Engineered for Every Environment." [level=2] [ref=e81]: Engineered forEvery Environment.
+          - paragraph [ref=e82]: From commercial walk-in chambers to high-capacity industrial compressor skids, every discipline follows the same mechanical standard.
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - button "01 Commercial Refrigeration" [expanded] [ref=e85]:
+              - generic [ref=e86]:
+                - generic [ref=e87]: "01"
+                - generic [ref=e88]: Commercial Refrigeration
+            - generic [ref=e91]:
+              - img "Commercial refrigeration skid assembly in charcoal studio lighting" [ref=e93]
+              - paragraph [ref=e94]: Precision cooling architecture for commercial premises, engineered for thermal stability, low acoustic footprint and dependable continuous operation.
+              - link "View Commercial" [ref=e95] [cursor=pointer]:
+                - /url: /services/commercial-refrigeration
+          - button "02 Industrial Refrigeration" [ref=e101]:
+            - generic [ref=e102]:
+              - generic [ref=e103]: "02"
+              - generic [ref=e104]: Industrial Refrigeration
+          - button "03 Cold Room Solutions" [ref=e108]:
+            - generic [ref=e109]:
+              - generic [ref=e110]: "03"
+              - generic [ref=e111]: Cold Room Solutions
+          - button "04 Installation and Commissioning" [ref=e115]:
+            - generic [ref=e116]:
+              - generic [ref=e117]: "04"
+              - generic [ref=e118]: Installation and Commissioning
+          - button "05 Service and Maintenance" [ref=e122]:
+            - generic [ref=e123]:
+              - generic [ref=e124]: "05"
+              - generic [ref=e125]: Service and Maintenance
+          - button "06 Energy Efficiency" [ref=e129]:
+            - generic [ref=e130]:
+              - generic [ref=e131]: "06"
+              - generic [ref=e132]: Energy Efficiency
+    - region "Equipment Showcase" [ref=e135]:
+      - generic [ref=e136]:
+        - generic [ref=e137]:
+          - generic [ref=e138]:
+            - paragraph [ref=e139]: 03 / HARDWARE ARCHITECTURE
+            - heading "System Components." [level=2] [ref=e140]: SystemComponents.
+          - paragraph [ref=e141]: Inspect the core refrigeration hardware assemblies. Select any component category or technical hotspot to review its mechanical role.
+        - tablist "Equipment categories" [ref=e142]:
+          - tab "EQ-01Industrial Compressors" [selected] [ref=e143]
+          - tab "EQ-02Condensers" [ref=e144]
+          - tab "EQ-03Evaporators" [ref=e145]
+          - tab "EQ-04Heat Exchangers" [ref=e146]
+          - tab "EQ-05Expansion Valves" [ref=e147]
+          - tab "EQ-06Refrigeration Control Systems" [ref=e148]
+        - generic [ref=e149]:
+          - generic [ref=e151]:
+            - img "Exploded industrial screw compressor skid on charcoal background" [ref=e153]
+            - button "Inspect Helical Twin-Screw Rotors" [pressed] [ref=e154]
+            - button "Inspect Spring-Loaded Valve Deck" [ref=e158]
+            - button "Inspect Copper-Wound Motor Stator" [ref=e160]
+            - button "Inspect Vertical Oil Separator" [ref=e162]
+            - button "Rotate 3D Model" [ref=e164]
+          - generic [ref=e169]:
+            - generic [ref=e170]:
+              - generic [ref=e171]:
+                - generic [ref=e172]: EQ-01 · Compression Core
+                - heading "Industrial Compressors" [level=3] [ref=e173]
+                - paragraph [ref=e174]: Twin-screw and multi-cylinder reciprocating compression assemblies engineered for stable mass flow across varying suction pressures.
+              - button "Technical Architecture Notes +" [ref=e176]:
+                - generic [ref=e177]: Technical Architecture Notes
+                - generic [ref=e178]: +
+              - generic [ref=e179]:
+                - generic [ref=e180]:
+                  - generic [ref=e181]: HS-01
+                  - generic [ref=e182]: ACTIVE HOTSPOT
+                - paragraph [ref=e183]: Helical Twin-Screw Rotors
+                - paragraph [ref=e184]: Precision-machined male and female helical rotors compress refrigerant vapour smoothly with minimal pulsation.
+            - generic [ref=e185]:
+              - button "Helical Twin-Screw Rotors" [ref=e186]
+              - button "Spring-Loaded Valve Deck" [ref=e187]
+              - button "Copper-Wound Motor Stator" [ref=e188]
+              - button "Vertical Oil Separator" [ref=e189]
+    - region "Interactive refrigeration cycle experience" [ref=e190]:
+      - generic [ref=e191]:
+        - paragraph [ref=e192]: The science of cooling
+        - heading "Cooling is a continuous cycle." [level=2] [ref=e193]
+        - paragraph [ref=e194]: Four essential processes work together to transfer heat and maintain controlled temperatures.
+      - generic [ref=e195]:
+        - generic [ref=e196]:
+          - generic:
+            - button "Compressor" [ref=e197] [cursor=pointer]:
+              - img "Industrial refrigeration compressor assembly" [ref=e200]
+            - button "Condenser" [ref=e202] [cursor=pointer]:
+              - img "Air-cooled condenser fan array with copper coil matrix" [ref=e205]
+            - button "Expansion Valve" [ref=e207] [cursor=pointer]:
+              - img "Thermostatic expansion valve with brass fittings" [ref=e210]
+            - button "Evaporator" [ref=e212] [cursor=pointer]:
+              - img "Unit cooler evaporator with air distribution fans" [ref=e215]
+          - generic [ref=e218]:
+            - button "1 Compression" [ref=e219]:
+              - generic [ref=e220]: "1"
+              - generic [ref=e221]: Compression
+            - button "2 Heat Rejection" [ref=e222]:
+              - generic [ref=e223]: "2"
+              - generic [ref=e224]: Heat Rejection
+            - button "3 Expansion" [ref=e225]:
+              - generic [ref=e226]: "3"
+              - generic [ref=e227]: Expansion
+            - button "4 Heat Absorption" [ref=e228]:
+              - generic [ref=e229]: "4"
+              - generic [ref=e230]: Heat Absorption
+          - generic [ref=e232]:
+            - button "Previous stage" [disabled] [ref=e233]
+            - button "Play" [ref=e237]
+            - button "Next stage" [ref=e240]
+          - generic [ref=e245]:
+            - generic [ref=e246]:
+              - heading "REFRIGERANT STATE" [level=4] [ref=e247]
+              - generic [ref=e248]:
+                - generic [ref=e249]: Inlet:Low-pressure vapour
+                - generic [ref=e252]: Outlet:High-pressure hot gas
+            - generic [ref=e255]:
+              - heading "Component" [level=4] [ref=e256]
+              - paragraph [ref=e257]: compressor
+            - generic [ref=e258]:
+              - heading "Key Process" [level=4] [ref=e259]
+              - paragraph [ref=e260]: The compressor raises the pressure and temperature of refrigerant vapour, preparing it to reject heat in the condenser.
+        - generic [ref=e262]:
+          - paragraph [ref=e263]: 01 • Compression
+          - heading "Pressure creates possibility" [level=3] [ref=e264]
+          - paragraph [ref=e265]: The compressor raises the pressure and temperature of refrigerant vapour, preparing it to reject heat in the condenser.
+    - region "About Shacoolease" [ref=e266]:
+      - generic [ref=e268]:
+        - generic [ref=e269]:
+          - generic [ref=e270]:
+            - paragraph [ref=e271]: 05 / ENGINEERING PHILOSOPHY
+            - heading "Precision Is Not Optional." [level=2] [ref=e272]: Precision IsNot Optional.
+          - generic [ref=e273]:
+            - paragraph [ref=e274]: Refrigeration plant operates continuously behind the scenes of critical food handling, cold storage and industrial production. When thermal stability slips, operational continuity is immediately compromised.
+            - paragraph [ref=e275]: Sha CoolEase Ltd approaches commercial and industrial refrigeration with mechanical discipline — matching compressor capacity, clean nitrogen-purged pipework, chiller and freezer room insulation and calibrated controls as one coherent engineering system.
+          - generic [ref=e276]:
+            - generic [ref=e277]:
+              - text: PRIMARY FOCUS
+              - paragraph [ref=e278]: Commercial & Industrial Refrigeration, Chiller & Freezer Rooms, Monoblock Systems
+            - generic [ref=e279]:
+              - text: GEOGRAPHIC COVERAGE
+              - paragraph [ref=e280]: United Kingdom
+          - link "Explore Our Standards" [ref=e281] [cursor=pointer]:
+            - /url: /about
+        - generic [ref=e286]:
+          - generic [ref=e287]:
+            - img "Macro view of twin helical screw compressor rotors and roller bearings" [ref=e289]
+            - paragraph [ref=e290]: FIG 01 · TWIN-SCREW COMPRESSION GEOMETRY & BEARING RACES
+          - generic [ref=e291]:
+            - img "Copper motor stator coils and precision steel drive shaft coupling" [ref=e293]
+            - paragraph [ref=e294]: FIG 02 · COPPER STATOR & COUPLING
+    - region "Industries Served" [ref=e295]:
+      - generic:
+        - generic:
+          - img "Industrial food and beverage refrigeration plant facility"
+      - generic [ref=e296]:
+        - generic [ref=e297]:
+          - generic [ref=e298]:
+            - paragraph [ref=e299]: 06 / SECTOR APPLICATIONS
+            - heading "Industries We Serve." [level=2] [ref=e300]: IndustriesWe Serve.
+          - paragraph [ref=e301]: Select an industry sector to inspect thermal requirements, system configurations and recommended engineering services.
+        - tablist "Industry sectors" [ref=e302]:
+          - tab "Food & Beverage" [selected] [ref=e303]
+          - tab "Retail" [ref=e304]
+          - tab "Hospitality" [ref=e305]
+          - tab "Cold Storage" [ref=e306]
+          - tab "Logistics" [ref=e307]
+          - tab "Manufacturing" [ref=e308]
+          - tab "Healthcare" [ref=e309]
+        - generic [ref=e310]:
+          - generic [ref=e311]:
+            - generic [ref=e312]: IND-01 · SECTOR PROFILE
+            - heading "Food & Beverage" [level=3] [ref=e313]
+            - paragraph [ref=e314]: Hygienic process cooling, blast chilling and temperature-controlled production storage engineered for strict food-safety compliance.
+            - generic [ref=e315]:
+              - paragraph [ref=e316]: KEY OPERATIONAL REQUIREMENTS
+              - list [ref=e317]:
+                - listitem [ref=e318]:
+                  - generic [ref=e320]: Tight temperature band stability during peak batch loading
+                - listitem [ref=e321]:
+                  - generic [ref=e323]: Washdown-resilient stainless housings and hygienic drainage
+                - listitem [ref=e324]:
+                  - generic [ref=e326]: Reliable defrost recovery to protect product surface integrity
+          - generic [ref=e327]:
+            - generic [ref=e328]:
+              - paragraph [ref=e329]: APPLICABLE SERVICES
+              - generic [ref=e330]:
+                - link "02Industrial Refrigeration →" [ref=e331] [cursor=pointer]:
+                  - /url: /services/industrial-refrigeration
+                  - generic [ref=e332]: 02Industrial Refrigeration
+                  - generic [ref=e333]: →
+                - link "03Cold Room Solutions →" [ref=e334] [cursor=pointer]:
+                  - /url: /services/cold-room-solutions
+                  - generic [ref=e335]: 03Cold Room Solutions
+                  - generic [ref=e336]: →
+                - link "05Service and Maintenance →" [ref=e337] [cursor=pointer]:
+                  - /url: /services/maintenance
+                  - generic [ref=e338]: 05Service and Maintenance
+                  - generic [ref=e339]: →
+            - link "Discuss Food & Beverage Cooling" [ref=e340] [cursor=pointer]:
+              - /url: /request-a-quote?industry=Food%20%26%20Beverage
+    - region "Featured Engineering Briefs" [ref=e345]:
+      - generic [ref=e346]:
+        - generic [ref=e347]:
+          - generic [ref=e348]:
+            - paragraph [ref=e349]: 07 / ILLUSTRATIVE PROJECT BRIEFS
+            - heading "Architectural Installations." [level=2] [ref=e350]: ArchitecturalInstallations.
+          - generic [ref=e351]:
+            - paragraph [ref=e352]: Development placeholders illustrating system scope and engineering approach. Verified UK client project photography and outcomes will replace these templates prior to commercial launch.
+            - generic [ref=e353]:
+              - button "Previous project" [ref=e354]
+              - button "Next project" [ref=e357]
+        - generic [ref=e360]:
+          - article [ref=e361]:
+            - link "Skid-mounted industrial refrigeration assembly with plate heat exchanger BRIEF-01 · PLACEHOLDER 01 · Industrial Manufacturing Dual-Stage Process Chiller Skid Skid-mounted screw compressor & brazed-plate secondary loop architecture" [ref=e362] [cursor=pointer]:
+              - /url: /projects/chilled-process-skid-brief
+              - generic [ref=e363]:
+                - img "Skid-mounted industrial refrigeration assembly with plate heat exchanger" [ref=e364]
+                - generic [ref=e365]: BRIEF-01 · PLACEHOLDER
+              - generic [ref=e366]:
+                - generic [ref=e367]: 01 · Industrial Manufacturing
+                - heading "Dual-Stage Process Chiller Skid" [level=3] [ref=e372]
+                - paragraph [ref=e373]: Skid-mounted screw compressor & brazed-plate secondary loop architecture
+          - article [ref=e374]:
+            - link "Centralised industrial refrigeration plant room with elevated condensers BRIEF-02 · PLACEHOLDER 02 · Cold Storage & Logistics Multi-Zone Cold Storage Plant Centralised chiller & sub-zero rack distribution with overhead condensers" [ref=e375] [cursor=pointer]:
+              - /url: /projects/multi-rack-cold-storage-brief
+              - generic [ref=e376]:
+                - img "Centralised industrial refrigeration plant room with elevated condensers" [ref=e377]
+                - generic [ref=e378]: BRIEF-02 · PLACEHOLDER
+              - generic [ref=e379]:
+                - generic [ref=e380]: 02 · Cold Storage & Logistics
+                - heading "Multi-Zone Cold Storage Plant" [level=3] [ref=e385]
+                - paragraph [ref=e386]: Centralised chiller & sub-zero rack distribution with overhead condensers
+          - article [ref=e387]:
+            - link "Commercial chiller plant system in charcoal studio lighting BRIEF-03 · PLACEHOLDER 03 · Food & Beverage / Retail Modular Chiller & Freezer Suite Walk-in insulated chambers paired with monoblock and split refrigeration" [ref=e388] [cursor=pointer]:
+              - /url: /projects/modular-cold-room-monoblock-brief
+              - generic [ref=e389]:
+                - img "Commercial chiller plant system in charcoal studio lighting" [ref=e390]
+                - generic [ref=e391]: BRIEF-03 · PLACEHOLDER
+              - generic [ref=e392]:
+                - generic [ref=e393]: 03 · Food & Beverage / Retail
+                - heading "Modular Chiller & Freezer Suite" [level=3] [ref=e398]
+                - paragraph [ref=e399]: Walk-in insulated chambers paired with monoblock and split refrigeration
+        - link "View All Project Briefs →" [ref=e403] [cursor=pointer]:
+          - /url: /projects
+    - region "Engineering Process" [ref=e404]:
+      - generic [ref=e405]:
+        - generic [ref=e407]:
+          - paragraph [ref=e408]: 08 / DELIVERY METHODOLOGY
+          - heading "Engineering Process." [level=2] [ref=e409]: EngineeringProcess.
+        - generic [ref=e411]:
+          - generic [ref=e412] [cursor=pointer]:
+            - generic [ref=e413]: "01"
+            - heading "Consultation" [level=3] [ref=e416]
+            - paragraph [ref=e417]: Defining thermal duty, operational schedule, spatial constraints and regulatory obligations.
+            - paragraph [ref=e418]: Every brief begins with engineering clarity — establishing product load, ambient envelope, target holding temperatures and future expansion allowances.
+            - img "Rim-lit compressor silhouette during initial engineering discovery" [ref=e420]
+          - generic [ref=e421] [cursor=pointer]:
+            - generic [ref=e422]: "02"
+            - heading "Site Assessment" [level=3] [ref=e425]
+            - paragraph [ref=e426]: Measuring electrical capacity, plant-room access, pipework routes and heat-rejection clearance.
+            - paragraph [ref=e427]: Detailed site surveying identifies structural mounting points, acoustic boundaries and airflow paths before fabrication or ordering begins.
+            - img "Industrial plant room spatial assessment" [ref=e429]
+          - generic [ref=e430] [cursor=pointer]:
+            - generic [ref=e431]: "03"
+            - heading "System Design" [level=3] [ref=e434]
+            - paragraph [ref=e435]: Selecting compressors, heat exchangers, controls and pipework geometry for balanced thermodynamic flow.
+            - paragraph [ref=e436]: Equipment is matched across compression, condensation and evaporation stages to prevent short-cycling, oil starvation and pressure drops.
+            - img "Exploded 3D engineering layout of compressor skid sub-assemblies" [ref=e438]
+          - generic [ref=e439] [cursor=pointer]:
+            - generic [ref=e440]: "04"
+            - heading "Installation" [level=3] [ref=e443]
+            - paragraph [ref=e444]: Executing skid placement, nitrogen-purged brazing, pressure testing and electrical termination.
+            - paragraph [ref=e445]: Clean mechanical execution keeps oxides and moisture out of the refrigerant circuit while protecting structural integrity.
+            - img "Precision valve deck and pipework installation on steel base skid" [ref=e447]
+          - generic [ref=e448] [cursor=pointer]:
+            - generic [ref=e449]: "05"
+            - heading "Commissioning" [level=3] [ref=e452]
+            - paragraph [ref=e453]: Verifying deep vacuum, refrigerant charge, superheat, subcooling and safety interlocks under load.
+            - paragraph [ref=e454]: Every pressure gauge, safety cut-out and control loop is tested and recorded before formal operational handover.
+            - img "Motor stator and shaft coupling commissioning inspection" [ref=e456]
+          - generic [ref=e457] [cursor=pointer]:
+            - generic [ref=e458]: "06"
+            - heading "Maintenance" [level=3] [ref=e461]
+            - paragraph [ref=e462]: Sustaining long-term efficiency and mechanical longevity through structured scheduled servicing.
+            - paragraph [ref=e463]: Periodic mechanical inspection preserves heat-transfer efficiency, oil cleanliness and early fault detection.
+            - img "Helical twin-screw rotor inspection during scheduled maintenance" [ref=e465]
+    - region "Energy Efficiency" [ref=e466]:
+      - generic [ref=e468]:
+        - generic [ref=e469]:
+          - generic [ref=e470]:
+            - paragraph [ref=e471]: 09 / THERMODYNAMIC DISCIPLINE
+            - heading "Operational Efficiency." [level=2] [ref=e472]: OperationalEfficiency.
+          - paragraph [ref=e473]: Efficient refrigeration engineering is rooted in physics — clean heat-transfer surfaces, minimal pressure losses and disciplined control setpoints rather than speculative claims.
+          - generic [ref=e474]:
+            - generic [ref=e475]:
+              - text: EFF-01
+              - heading "System Optimisation" [level=3] [ref=e476]
+              - paragraph [ref=e477]: Aligning compressor staging, evaporator superheat and condenser airflow with actual facility thermal loads.
+            - generic [ref=e478]:
+              - text: EFF-02
+              - heading "Heat Recovery" [level=3] [ref=e479]
+              - paragraph [ref=e480]: Evaluating high-grade discharge heat capture opportunities for process water pre-heating where viable.
+            - generic [ref=e481]:
+              - text: EFF-03
+              - heading "Refrigerant Management" [level=3] [ref=e482]
+              - paragraph [ref=e483]: Structured leak testing, tight brazed joints and charge verification aligned with UK compliance.
+            - generic [ref=e484]:
+              - text: EFF-04
+              - heading "Equipment Lifecycle" [level=3] [ref=e485]
+              - paragraph [ref=e486]: Reducing thermal and mechanical stress on bearings, valve plates and motors to extend service intervals.
+        - generic [ref=e487]:
+          - img "Brazed-plate heat exchanger and copper refrigeration pipework" [ref=e489]
+          - generic [ref=e490]:
+            - generic [ref=e491]: HEAT EXCHANGE · HEAD-PRESSURE BALANCE · LIFECYCLE TUNING
+            - link "Efficiency Engineering" [ref=e492] [cursor=pointer]:
+              - /url: /services/energy-efficiency
+    - region "Maintenance and Support" [ref=e497]:
+      - generic [ref=e499]:
+        - img "Exposed compressor valve deck springs and shaft coupling during inspection" [ref=e502]
+        - generic [ref=e503]:
+          - generic [ref=e504]:
+            - paragraph [ref=e505]: 10 / LIFECYCLE SUPPORT
+            - heading "Maintenance & Servicing." [level=2] [ref=e506]: Maintenance& Servicing.
+          - paragraph [ref=e507]: Scheduled mechanical inspection protects oil condition, valve integrity and motor windings before wear escalates into unscheduled plant downtime.
+          - list [ref=e508]:
+            - listitem [ref=e509]:
+              - generic [ref=e510]: Preventive maintenance inspections
+              - generic [ref=e511]: "01"
+            - listitem [ref=e512]:
+              - generic [ref=e513]: Equipment servicing & coil cleaning
+              - generic [ref=e514]: "02"
+            - listitem [ref=e515]:
+              - generic [ref=e516]: Thermodynamic & electrical fault diagnosis
+              - generic [ref=e517]: "03"
+            - listitem [ref=e518]:
+              - generic [ref=e519]: Corrective breakdown engineering
+              - generic [ref=e520]: "04"
+          - generic [ref=e521]:
+            - link "Enquire About Maintenance" [ref=e522] [cursor=pointer]:
+              - /url: /request-a-quote?service=Service%20and%20Maintenance
+            - link "Service Details" [ref=e527] [cursor=pointer]:
+              - /url: /services/maintenance
+    - region "Request a Refrigeration Engineering Quote" [ref=e532]:
+      - generic [ref=e534]:
+        - generic [ref=e535]:
+          - generic [ref=e536]:
+            - paragraph [ref=e537]: 11 / PROJECT INITIATION
+            - heading "Let's Engineer What's Next." [level=2] [ref=e538]: Let's EngineerWhat's Next.
+          - paragraph [ref=e539]: Discuss your refrigeration requirements with our team. Share your room dimensions, cooling duty or servicing needs to receive a structured engineering response.
+          - generic [ref=e540]:
+            - generic [ref=e541]:
+              - text: CORPORATE ENTITY
+              - paragraph [ref=e542]: Sha CoolEase Ltd · United Kingdom
+            - generic [ref=e543]:
+              - text: ENQUIRIES
+              - paragraph [ref=e544]: enquiries@shacoolease.co.uk
+            - generic [ref=e545]:
+              - text: SERVICE COVERAGE
+              - paragraph [ref=e546]: Commercial and industrial refrigeration engineering across the United Kingdom
+        - generic [ref=e548]:
+          - generic [aria-hidden] [ref=e549]:
+            - text: Website
+            - textbox [ref=e550]
+          - generic [ref=e551]:
+            - generic [ref=e552]:
+              - generic [ref=e553]:
+                - generic [ref=e554]: "01"
+                - generic [ref=e555]: Contact
+              - generic [ref=e556]:
+                - generic [ref=e557]: "02"
+                - generic [ref=e558]: Specification
+              - generic [ref=e559]:
+                - generic [ref=e560]: "03"
+                - generic [ref=e561]: Schedule
+            - generic [ref=e562]: STEP 01 / 03
+          - generic [ref=e563]:
+            - generic [ref=e564]:
+              - generic [ref=e565]: Full Name *
+              - textbox "Full Name *" [ref=e566]:
+                - /placeholder: e.g. Alex Carter
+            - generic [ref=e567]:
+              - generic [ref=e568]: Company / Organisation *
+              - textbox "Company / Organisation *" [ref=e569]:
+                - /placeholder: e.g. Midlands Cold Chain Ltd
+            - generic [ref=e570]:
+              - generic [ref=e571]: Work Email *
+              - textbox "Work Email *" [ref=e572]:
+                - /placeholder: name@company.co.uk
+            - generic [ref=e573]:
+              - generic [ref=e574]: Telephone *
+              - textbox "Telephone *" [ref=e575]:
+                - /placeholder: +44 (0) ...
+          - generic [ref=e576]:
+            - generic [ref=e577]: UK COMMERCIAL & INDUSTRIAL
+            - button "Continue" [ref=e578]
+  - contentinfo [ref=e582]:
+    - generic [ref=e583]:
+      - generic [ref=e584]:
+        - generic [ref=e585]:
+          - generic [ref=e586]: SHACOOLEASE
+          - paragraph [ref=e589]: Commercial and industrial refrigeration engineering across the United Kingdom. Precision commercial and industrial refrigeration engineering designed around reliability and operational efficiency.
+          - generic [ref=e590]:
+            - paragraph [ref=e591]: "Corporate Entity: Sha CoolEase Ltd (UK)"
+            - paragraph [ref=e592]: "Office: United Kingdom (Registered office details pending client confirmation)"
+            - paragraph [ref=e593]:
+              - text: "Email:"
+              - link "enquiries@shacoolease.co.uk" [ref=e594] [cursor=pointer]:
+                - /url: mailto:enquiries@shacoolease.co.uk
+        - generic [ref=e595]:
+          - paragraph [ref=e596]: NAVIGATION
+          - list [ref=e597]:
+            - listitem [ref=e598]:
+              - link "About" [ref=e599] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e600]:
+              - link "Services" [ref=e601] [cursor=pointer]:
+                - /url: /services
+            - listitem [ref=e602]:
+              - link "Industries" [ref=e603] [cursor=pointer]:
+                - /url: /industries
+            - listitem [ref=e604]:
+              - link "Projects" [ref=e605] [cursor=pointer]:
+                - /url: /projects
+            - listitem [ref=e606]:
+              - link "Insights" [ref=e607] [cursor=pointer]:
+                - /url: /insights
+            - listitem [ref=e608]:
+              - link "Careers" [ref=e609] [cursor=pointer]:
+                - /url: /careers
+            - listitem [ref=e610]:
+              - link "Contact" [ref=e611] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e612]:
+          - paragraph [ref=e613]: ENGINEERING SERVICES
+          - list [ref=e614]:
+            - listitem [ref=e615]:
+              - link "Commercial Refrigeration" [ref=e616] [cursor=pointer]:
+                - /url: /services/commercial-refrigeration
+            - listitem [ref=e617]:
+              - link "Industrial Refrigeration" [ref=e618] [cursor=pointer]:
+                - /url: /services/industrial-refrigeration
+            - listitem [ref=e619]:
+              - link "Cold Room Solutions" [ref=e620] [cursor=pointer]:
+                - /url: /services/cold-room-solutions
+            - listitem [ref=e621]:
+              - link "Installation and Commissioning" [ref=e622] [cursor=pointer]:
+                - /url: /services/installation
+            - listitem [ref=e623]:
+              - link "Service and Maintenance" [ref=e624] [cursor=pointer]:
+                - /url: /services/maintenance
+            - listitem [ref=e625]:
+              - link "Energy Efficiency" [ref=e626] [cursor=pointer]:
+                - /url: /services/energy-efficiency
+        - generic [ref=e627]:
+          - generic [ref=e628]:
+            - paragraph [ref=e629]: GOVERNANCE
+            - list [ref=e630]:
+              - listitem [ref=e631]:
+                - link "Privacy Policy" [ref=e632] [cursor=pointer]:
+                  - /url: /privacy-policy
+              - listitem [ref=e633]:
+                - link "Cookie Policy" [ref=e634] [cursor=pointer]:
+                  - /url: /cookie-policy
+              - listitem [ref=e635]:
+                - link "Terms & Conditions" [ref=e636] [cursor=pointer]:
+                  - /url: /terms
+          - button "Back to Top" [ref=e637]
+      - paragraph [aria-hidden] [ref=e642]: SHACOOLEASE
+      - generic [ref=e643]:
+        - paragraph [ref=e644]: © 2026 Sha CoolEase Ltd. All rights reserved.
+        - paragraph [ref=e645]: ENGINEERING BELOW ZERO · UNITED KINGDOM
+  - generic [ref=e648]:
+    - generic [ref=e649]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=e652]

@@ -1,0 +1,284 @@
+@import "tailwindcss";
+
+:root {
+  --brand-deep-navy: #082238;
+  --brand-industrial-blue: #105579;
+  --brand-ocean-blue: #208ab5;
+  --brand-ice-cyan: #65c1db;
+  --brand-warning: #d8b56c;
+  --brand-danger: #e6a2a2;
+  --bg-pure: #090d12;
+  --bg-charcoal: #101820;
+  --bg-carbon: #14232f;
+  --bg-graphite: #1a2b38;
+  --border-gunmetal: #233644;
+  --border-strong: #385060;
+  --text-dim: #718895;
+  --text-steel: #94a9b5;
+  --text-silver: #c6d4dc;
+  --text-ice: #f2f7fa;
+}
+
+@theme inline {
+  --color-pure: var(--bg-pure);
+  --color-charcoal: var(--bg-charcoal);
+  --color-carbon: var(--bg-carbon);
+  --color-graphite: var(--bg-graphite);
+  --color-gunmetal: var(--border-gunmetal);
+  --color-border-strong: var(--border-strong);
+  --color-dim: var(--text-dim);
+  --color-steel: var(--text-steel);
+  --color-silver: var(--text-silver);
+  --color-ice: var(--text-ice);
+  --color-brand-navy: var(--brand-deep-navy);
+  --color-brand-blue: var(--brand-industrial-blue);
+  --color-brand-ocean: var(--brand-ocean-blue);
+  --color-brand-cyan: var(--brand-ice-cyan);
+  --color-warning: var(--brand-warning);
+  --color-danger: var(--brand-danger);
+  --color-copper: #c87a4b;
+  --color-brass: #c29b48;
+  --font-display: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-pure);
+    color: var(--text-ice);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--bg-pure);
+    color: var(--text-ice);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: rgba(101, 193, 219, 0.24);
+    color: var(--text-ice);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-ice-cyan);
+    outline-offset: 2px;
+  }
+}
+
+/* Global editorial container architecture */
+.container-editorial {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+/* Reusable vertical section spacing system */
+:root {
+  --section-space-mobile: 3rem;    /* 48px */
+  --section-space-tablet: 4rem;    /* 64px */
+  --section-space-desktop: 6rem;   /* 96px */
+  --section-space-compact: 3.5rem; /* 56px */
+}
+
+.section-space {
+  padding-block: var(--section-space-mobile);
+}
+
+@media (min-width: 768px) {
+  .section-space {
+    padding-block: var(--section-space-tablet);
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-space {
+    padding-block: var(--section-space-desktop);
+  }
+}
+
+.section-space-compact {
+  padding-block: var(--section-space-compact);
+}
+
+/* Editorial typography system */
+.display-hero {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 5.5vw, 5.75rem);
+  font-weight: 500;
+  line-height: 0.96;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.display-page {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.2vw, 4.25rem);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.display-section {
+  font-family: var(--font-display);
+  font-size: clamp(1.875rem, 3.4vw, 3.375rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.display-sub {
+  font-family: var(--font-display);
+  font-size: clamp(1.375rem, 2vw, 1.875rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.body-lg {
+  font-size: clamp(1.0625rem, 1.2vw, 1.25rem);
+  line-height: 1.62;
+  letter-spacing: -0.01em;
+}
+
+.body {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.tech-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Hero engineering stage and seamless equipment blending */
+.hero-engineering {
+  background-color: var(--bg-pure);
+}
+
+.hero-atmospheric-bg {
+  background:
+    radial-gradient(ellipse 70% 65% at 68% 52%, rgba(16, 85, 121, 0.18) 0%, rgba(8, 34, 56, 0.08) 45%, transparent 74%),
+    radial-gradient(circle at 20% 28%, rgba(101, 193, 219, 0.05) 0%, transparent 50%),
+    linear-gradient(180deg, #090d12 0%, #090d12 72%, #0b1118 100%);
+}
+
+.hero-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(198, 212, 220, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(198, 212, 220, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 80% 70% at 60% 50%, black 20%, transparent 80%);
+}
+
+.hero-compressor-wrapper {
+  mask-image: radial-gradient(ellipse 86% 84% at 54% 50%, black 52%, rgba(0, 0, 0, 0.85) 70%, transparent 96%);
+  -webkit-mask-image: radial-gradient(ellipse 86% 84% at 54% 50%, black 52%, rgba(0, 0, 0, 0.85) 70%, transparent 96%);
+}
+
+.hero-compressor-enhance {
+  filter: contrast(1.06) brightness(1.03);
+}
+
+.hero-compressor-reflection {
+  background: radial-gradient(ellipse 64% 50% at 54% 48%, rgba(101, 193, 219, 0.12) 0%, rgba(16, 85, 121, 0.06) 48%, transparent 78%);
+}
+
+.hero-brand-lockup {
+  opacity: 0.95;
+}
+
+@keyframes hero-hotspot-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.hero-hotspot-pulse {
+  animation: hero-hotspot-ring 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes hero-arrive-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hero-arrive-image {
+  from {
+    opacity: 0;
+    transform: scale(1.025);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.hero-image-arrive {
+  animation: hero-arrive-image 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-title-reveal {
+  animation: hero-arrive-up 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-copy-arrive {
+  animation: hero-arrive-up 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+}
+
+.hero-copy-arrive--body {
+  animation-delay: 0.14s;
+}
+
+.hero-copy-arrive--actions {
+  animation-delay: 0.2s;
+}
+
+.hero-progress-line {
+  transform-origin: left center;
+}
+
+.hero-scroll-line {
+  animation: hero-arrive-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-hotspot-pulse,
+  .hero-image-arrive,
+  .hero-title-reveal,
+  .hero-copy-arrive,
+  .hero-scroll-line {
+    animation: none !important;
+  }
+}

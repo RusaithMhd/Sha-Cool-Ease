@@ -1,0 +1,2252 @@
+{
+  "baseURL": "http://localhost:3000",
+  "viewports": [
+    2560,
+    1920,
+    1440,
+    1280,
+    1024,
+    768,
+    430,
+    390,
+    360
+  ],
+  "runtimeErrors": [],
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "Engineering Below Zero — Commercial & Industrial Refrigeration UK",
+      "h1": "Engineering\nbelow zero.",
+      "h2": [
+        "Precision from within",
+        "Engineered for\nEvery Environment.",
+        "System\nComponents.",
+        "Cooling moves heat through a continuous cycle.",
+        "Precision Is\nNot Optional.",
+        "Designed around the demands of each sector.",
+        "Architectural\nInstallations.",
+        "From first brief to reliable operation.",
+        "Operational\nEfficiency.",
+        "Maintenance\n& Servicing.",
+        "Let's Engineer\nWhat's Next."
+      ],
+      "sections": [
+        {
+          "label": "Hero — Engineering below zero",
+          "x": 0,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "label": "Engineering exploration — Compressor sequence",
+          "x": 0,
+          "width": 1440,
+          "height": 3421
+        },
+        {
+          "label": "Engineered forEvery Environment.",
+          "x": 0,
+          "width": 1440,
+          "height": 1322
+        },
+        {
+          "label": "Equipment Showcase",
+          "x": 0,
+          "width": 1440,
+          "height": 1445
+        },
+        {
+          "label": "Cooling moves heat through a continuous cycle.",
+          "x": 0,
+          "width": 1440,
+          "height": 1222
+        },
+        {
+          "label": "About Shacoolease",
+          "x": 0,
+          "width": 1440,
+          "height": 974
+        },
+        {
+          "label": "Industries served",
+          "x": 0,
+          "width": 1440,
+          "height": 1404
+        },
+        {
+          "label": "Featured Engineering Briefs",
+          "x": 0,
+          "width": 1440,
+          "height": 1186
+        },
+        {
+          "label": "From first brief to reliable operation.",
+          "x": 0,
+          "width": 1440,
+          "height": 1139
+        },
+        {
+          "label": "Energy Efficiency",
+          "x": 0,
+          "width": 1440,
+          "height": 1081
+        },
+        {
+          "label": "Maintenance and Support",
+          "x": 0,
+          "width": 1440,
+          "height": 818
+        },
+        {
+          "label": "Request a Refrigeration Engineering Quote",
+          "x": 0,
+          "width": 1440,
+          "height": 798
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "title": "About Shacoolease — UK Refrigeration Engineering | SHACOOLEASE",
+      "h1": "Precision in every degree.",
+      "h2": [
+        "Built around thermodynamic stability and mechanical clarity."
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "Built around thermodynamic stability and mechanical clarity.",
+          "x": 0,
+          "width": 1440,
+          "height": 1042
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "title": "Refrigeration Services — Commercial & Industrial UK | SHACOOLEASE",
+      "h1": "Refrigeration services, engineered for the work they do.",
+      "h2": [
+        "Commercial Refrigeration"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 643
+        },
+        {
+          "label": "Refrigeration engineering services",
+          "x": 0,
+          "width": 1440,
+          "height": 825
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/services/commercial-refrigeration",
+      "status": 200,
+      "title": "Commercial Refrigeration — UK Engineering Services | SHACOOLEASE",
+      "h1": "Commercial Refrigeration",
+      "h2": [],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 973
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/services/industrial-refrigeration",
+      "status": 200,
+      "title": "Industrial Refrigeration — UK Engineering Services | SHACOOLEASE",
+      "h1": "Industrial Refrigeration",
+      "h2": [],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 973
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/services/cold-room-solutions",
+      "status": 200,
+      "title": "Cold Room Solutions — UK Engineering Services | SHACOOLEASE",
+      "h1": "Cold Room Solutions",
+      "h2": [],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 973
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/services/installation",
+      "status": 200,
+      "title": "Installation and Commissioning — UK Engineering Services | SHACOOLEASE",
+      "h1": "Installation and Commissioning",
+      "h2": [],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 572
+        },
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 949
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/services/maintenance",
+      "status": 200,
+      "title": "Service and Maintenance — UK Engineering Services | SHACOOLEASE",
+      "h1": "Service and Maintenance",
+      "h2": [],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 973
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/services/energy-efficiency",
+      "status": 200,
+      "title": "Energy Efficiency — UK Engineering Services | SHACOOLEASE",
+      "h1": "Energy Efficiency",
+      "h2": [],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 973
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/industries",
+      "status": 200,
+      "title": "Industries Served — Commercial & Industrial Sectors UK | SHACOOLEASE",
+      "h1": "Refrigeration engineering across 7 sectors.",
+      "h2": [
+        "Sector applications"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 572
+        },
+        {
+          "label": "Industries served",
+          "x": 0,
+          "width": 1440,
+          "height": 1092
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/projects",
+      "status": 200,
+      "title": "Project Briefs — Refrigeration Engineering Portfolio | SHACOOLEASE",
+      "h1": "Project briefs.",
+      "h2": [
+        "Dual-Stage Process Chiller Skid",
+        "Multi-Zone Cold Storage Plant",
+        "Modular Chiller & Freezer Suite"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 532
+        },
+        {
+          "label": "Dual-Stage Process Chiller Skid",
+          "x": 0,
+          "width": 1440,
+          "height": 761
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/projects/chilled-process-skid-brief",
+      "status": 200,
+      "title": "Dual-Stage Process Chiller Skid — Engineering Brief | SHACOOLEASE",
+      "h1": "Dual-Stage Process Chiller Skid",
+      "h2": [
+        "01 // OVERVIEW",
+        "02 // ENGINEERING CHALLENGE",
+        "03 // PROPOSED ARCHITECTURE"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 572
+        },
+        {
+          "label": "01 // OVERVIEW",
+          "x": 0,
+          "width": 1440,
+          "height": 1923
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/projects/multi-rack-cold-storage-brief",
+      "status": 200,
+      "title": "Multi-Zone Cold Storage Plant — Engineering Brief | SHACOOLEASE",
+      "h1": "Multi-Zone Cold Storage Plant",
+      "h2": [
+        "01 // OVERVIEW",
+        "02 // ENGINEERING CHALLENGE",
+        "03 // PROPOSED ARCHITECTURE"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "01 // OVERVIEW",
+          "x": 0,
+          "width": 1440,
+          "height": 1893
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/projects/modular-cold-room-monoblock-brief",
+      "status": 200,
+      "title": "Modular Chiller & Freezer Suite — Engineering Brief | SHACOOLEASE",
+      "h1": "Modular Chiller & Freezer Suite",
+      "h2": [
+        "01 // OVERVIEW",
+        "02 // ENGINEERING CHALLENGE",
+        "03 // PROPOSED ARCHITECTURE"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 572
+        },
+        {
+          "label": "01 // OVERVIEW",
+          "x": 0,
+          "width": 1440,
+          "height": 1885
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/insights",
+      "status": 200,
+      "title": "Engineering Insights — Technical Notes | SHACOOLEASE",
+      "h1": "Engineering journal.",
+      "h2": [
+        "Why Stable Superheat Protects Compressor Bearings and Valves",
+        "Condenser Heat Rejection & Head-Pressure Discipline",
+        "Vapour Barriers, Door Discipline & Thermal Envelope Design"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "Why Stable Superheat Protects Compressor Bearings and Valves",
+          "x": 0,
+          "width": 1440,
+          "height": 738
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/insights/superheat-and-compressor-longevity",
+      "status": 200,
+      "title": "Why Stable Superheat Protects Compressor Bearings and Valves | SHACOOLEASE",
+      "h1": "Why Stable Superheat Protects Compressor Bearings and Valves",
+      "h2": [
+        "Preventing Liquid Floodback",
+        "Balancing Expansion Valve Response",
+        "Commissioning Verification"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 643
+        },
+        {
+          "label": "Preventing Liquid Floodback",
+          "x": 320,
+          "width": 800,
+          "height": 147
+        },
+        {
+          "label": "Balancing Expansion Valve Response",
+          "x": 320,
+          "width": 800,
+          "height": 121
+        },
+        {
+          "label": "Commissioning Verification",
+          "x": 320,
+          "width": 800,
+          "height": 147
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/insights/condenser-fouling-and-head-pressure",
+      "status": 200,
+      "title": "Condenser Heat Rejection & Head-Pressure Discipline | SHACOOLEASE",
+      "h1": "Condenser Heat Rejection & Head-Pressure Discipline",
+      "h2": [
+        "The Cost of Elevated Discharge Pressure",
+        "Airflow & Coil Maintenance"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 572
+        },
+        {
+          "label": "The Cost of Elevated Discharge Pressure",
+          "x": 320,
+          "width": 800,
+          "height": 147
+        },
+        {
+          "label": "Airflow & Coil Maintenance",
+          "x": 320,
+          "width": 800,
+          "height": 147
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/insights/cold-room-envelope-integrity",
+      "status": 200,
+      "title": "Vapour Barriers, Door Discipline & Thermal Envelope Design | SHACOOLEASE",
+      "h1": "Vapour Barriers, Door Discipline & Thermal Envelope Design",
+      "h2": [
+        "Moisture Infiltration & Defrost Load",
+        "Integrated Room Specification"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 643
+        },
+        {
+          "label": "Moisture Infiltration & Defrost Load",
+          "x": 320,
+          "width": 800,
+          "height": 121
+        },
+        {
+          "label": "Integrated Room Specification",
+          "x": 320,
+          "width": 800,
+          "height": 121
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/careers",
+      "status": 200,
+      "title": "Careers — Refrigeration Engineers & Technicians UK | SHACOOLEASE",
+      "h1": "Careers at SHACOOLEASE.",
+      "h2": [
+        "Commercial Refrigeration & Cold-Room Installation Engineer",
+        "Industrial Service & Fault Diagnostic Engineer"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "Commercial Refrigeration & Cold-Room Installation Engineer",
+          "x": 0,
+          "width": 1440,
+          "height": 500
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "title": "Contact Shacoolease — UK Refrigeration Engineering | SHACOOLEASE",
+      "h1": "Talk with our team.",
+      "h2": [],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 618
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/request-a-quote",
+      "status": 200,
+      "title": "Request a Quote — Refrigeration Engineering UK | SHACOOLEASE",
+      "h1": "Request a quote.",
+      "h2": [],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 618
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/privacy-policy",
+      "status": 200,
+      "title": "Privacy Policy (Draft) | SHACOOLEASE",
+      "h1": "PRIVACY POLICY",
+      "h2": [
+        "1. Data Controller",
+        "2. Information Collected",
+        "3. Lawful Basis & Retention",
+        "4. Your UK GDPR Rights"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "1. Data Controller",
+          "x": 0,
+          "width": 1440,
+          "height": 911
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/cookie-policy",
+      "status": 200,
+      "title": "Cookie Policy (Draft) | SHACOOLEASE",
+      "h1": "COOKIE POLICY",
+      "h2": [
+        "1. Strictly Necessary Storage",
+        "2. Non-Essential Analytics"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 472
+        },
+        {
+          "label": "1. Strictly Necessary Storage",
+          "x": 0,
+          "width": 1440,
+          "height": 579
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    },
+    {
+      "route": "/terms",
+      "status": 200,
+      "title": "Terms & Conditions (Draft) | SHACOOLEASE",
+      "h1": "TERMS & CONDITIONS",
+      "h2": [
+        "1. Conceptual Visualisations & Specifications",
+        "2. Quotations & Site Surveys",
+        "3. Governing Law"
+      ],
+      "sections": [
+        {
+          "label": "",
+          "x": 0,
+          "width": 1440,
+          "height": 502
+        },
+        {
+          "label": "1. Conceptual Visualisations & Specifications",
+          "x": 0,
+          "width": 1440,
+          "height": 734
+        }
+      ],
+      "brokenImages": [],
+      "viewports": [
+        {
+          "width": 2560,
+          "overflow": false,
+          "viewport": 2560,
+          "document": 2560,
+          "scroll": 2560
+        },
+        {
+          "width": 1920,
+          "overflow": false,
+          "viewport": 1920,
+          "document": 1920,
+          "scroll": 1920
+        },
+        {
+          "width": 1440,
+          "overflow": false,
+          "viewport": 1440,
+          "document": 1440,
+          "scroll": 1440
+        },
+        {
+          "width": 1280,
+          "overflow": false,
+          "viewport": 1280,
+          "document": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1024,
+          "overflow": false,
+          "viewport": 1024,
+          "document": 1024,
+          "scroll": 1024
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "viewport": 768,
+          "document": 768,
+          "scroll": 768
+        },
+        {
+          "width": 430,
+          "overflow": false,
+          "viewport": 430,
+          "document": 430,
+          "scroll": 430
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "viewport": 390,
+          "document": 390,
+          "scroll": 390
+        },
+        {
+          "width": 360,
+          "overflow": false,
+          "viewport": 360,
+          "document": 360,
+          "scroll": 360
+        }
+      ]
+    }
+  ]
+}

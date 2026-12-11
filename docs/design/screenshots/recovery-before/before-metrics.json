@@ -1,0 +1,65 @@
+{
+  "home": {
+    "h1FontSize": "16px",
+    "h1Left": 0,
+    "navLeft": 0,
+    "bodyBg": "rgb(9, 13, 18)",
+    "overflow": false
+  },
+  "about": {
+    "h1FontSize": "16px",
+    "h1Left": 0,
+    "navLeft": 0,
+    "bodyBg": "rgb(9, 13, 18)",
+    "overflow": false
+  },
+  "services": {
+    "h1FontSize": "16px",
+    "h1Left": 0,
+    "navLeft": 0,
+    "bodyBg": "rgb(9, 13, 18)",
+    "overflow": false
+  },
+  "service-commercial": {
+    "h1FontSize": "16px",
+    "h1Left": 0,
+    "navLeft": 0,
+    "bodyBg": "rgb(9, 13, 18)",
+    "overflow": false
+  },
+  "industries": {
+    "h1FontSize": "16px",
+    "h1Left": 0,
+    "navLeft": 0,
+    "bodyBg": "rgb(9, 13, 18)",
+    "overflow": false
+  },
+  "projects": {
+    "h1FontSize": "16px",
+    "h1Left": 0,
+    "navLeft": 0,
+    "bodyBg": "rgb(9, 13, 18)",
+    "overflow": false
+  },
+  "insights": {
+    "h1FontSize": "16px",
+    "h1Left": 0,
+    "navLeft": 0,
+    "bodyBg": "rgb(9, 13, 18)",
+    "overflow": false
+  },
+  "contact": {
+    "h1FontSize": "16px",
+    "h1Left": 0,
+    "navLeft": 0,
+    "bodyBg": "rgb(9, 13, 18)",
+    "overflow": false
+  },
+  "quote": {
+    "h1FontSize": "16px",
+    "h1Left": 0,
+    "navLeft": 0,
+    "bodyBg": "rgb(9, 13, 18)",
+    "overflow": false
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "390": {
+    "overflow": false,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "logoWidth": 138,
+    "logoHeight": 44,
+    "logoLeft": 20,
+    "h1FontSize": "44px",
+    "h1Left": 20,
+    "eyebrowText": "UK / Precision Refrigeration"
+  },
+  "430": {
+    "overflow": false,
+    "scrollWidth": 430,
+    "innerWidth": 430,
+    "logoWidth": 138,
+    "logoHeight": 44,
+    "logoLeft": 20,
+    "h1FontSize": "44px",
+    "h1Left": 20,
+    "eyebrowText": "UK / Precision Refrigeration"
+  },
+  "768": {
+    "overflow": false,
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "logoWidth": 164,
+    "logoHeight": 52,
+    "logoLeft": 31,
+    "h1FontSize": "44px",
+    "h1Left": 31,
+    "eyebrowText": "UK / Precision Refrigeration"
+  },
+  "1024": {
+    "overflow": false,
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "logoWidth": 178,
+    "logoHeight": 56,
+    "logoLeft": 41,
+    "h1FontSize": "56.32px",
+    "h1Left": 41,
+    "eyebrowText": "UK / Precision Refrigeration"
+  },
+  "1280": {
+    "overflow": false,
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "logoWidth": 178,
+    "logoHeight": 56,
+    "logoLeft": 51,
+    "h1FontSize": "70.4px",
+    "h1Left": 51,
+    "eyebrowText": "UK / Precision Refrigeration"
+  },
+  "1440": {
+    "overflow": false,
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "logoWidth": 178,
+    "logoHeight": 56,
+    "logoLeft": 58,
+    "h1FontSize": "79.2px",
+    "h1Left": 58,
+    "eyebrowText": "UK / Precision Refrigeration"
+  },
+  "1920": {
+    "overflow": false,
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "logoWidth": 178,
+    "logoHeight": 56,
+    "logoLeft": 304,
+    "h1FontSize": "92px",
+    "h1Left": 304,
+    "eyebrowText": "UK / Precision Refrigeration"
+  },
+  "2560": {
+    "overflow": false,
+    "scrollWidth": 2560,
+    "innerWidth": 2560,
+    "logoWidth": 178,
+    "logoHeight": 56,
+    "logoLeft": 624,
+    "h1FontSize": "92px",
+    "h1Left": 624,
+    "eyebrowText": "UK / Precision Refrigeration"
+  }
+}
