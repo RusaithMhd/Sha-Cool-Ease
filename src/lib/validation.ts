@@ -65,3 +65,10 @@ export const quoteFormSchema = z.object({
 });
 
 export type QuoteFormValues = z.infer<typeof quoteFormSchema>;
+
+/**
+ * Client-side enquiry schema omitting legacy server honeypot fields so browser
+ * autofill on hidden inputs cannot block local communication actions.
+ */
+export const clientEnquirySchema = quoteFormSchema.omit({ website: true });
+export type ClientEnquiryValues = z.infer<typeof clientEnquirySchema>;

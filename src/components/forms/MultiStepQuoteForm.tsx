@@ -2,15 +2,36 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { useForm } from "react-hook-form";
+import { useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AnimatePresence, motion } from "motion/react";
-import { ArrowLeft, ArrowRight, CheckCircle2, FileUp, Loader2 } from "lucide-react";
 import {
+  ArrowLeft,
+  ArrowRight,
+  Check,
+  Copy,
+  Download,
+  FileUp,
+  Mail,
+  Share2,
+  X,
+} from "lucide-react";
+import { siteConfig } from "@/config/site";
+import { buildMailtoUrl, buildWhatsAppUrl, formatEnquiryMessage } from "@/lib/enquiry";
+import {
+  canShareFilesNatively,
+  formatFileSize,
+  generateEnquiryZipBlob,
+  MAX_ENQUIRY_FILES,
+  startNativeShare,
+  triggerZipDownload,
+  validateEnquiryFiles,
+} from "@/lib/enquiry-package";
+import {
+  clientEnquirySchema,
+  type ClientEnquiryValues,
   CONTACT_METHOD_OPTIONS,
   INDUSTRY_OPTIONS,
-  quoteFormSchema,
-  type QuoteFormValues,
   SERVICE_OPTIONS,
   TIMELINE_OPTIONS,
 } from "@/lib/validation";
@@ -23,11 +44,13 @@ interface MultiStepQuoteFormProps {
 export function MultiStepQuoteForm({ defaultService, defaultIndustry }: MultiStepQuoteFormProps) {
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [serverError, setServerError] = useState<string | null>(null);
-  const [result, setResult] = useState<{
-    deliveryMode: "live" | "development";
-    reference: string;
-    message: string;
-  } | null>(null);
+  const [preparedNotice, setPreparedNotice] = useState<string | null>(null);
+  const [manualCopyText, setManualCopyText] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
+  const [isPackaging, setIsPackaging] = useState(false);
+  const [selectedFiles, setSelectedFiles] = useState<File[]>([]);
+  const [fileError, setFileError] = useState<string | null>(null);
+  const [isDraggingFiles, setIsDraggingFiles] = useState(false);
 
   const validService = SERVICE_OPTIONS.includes(defaultService as (typeof SERVICE_OPTIONS)[number])
     ? (defaultService as (typeof SERVICE_OPTIONS)[number])
@@ -43,11 +66,14 @@ export function MultiStepQuoteForm({ defaultService, defaultIndustry }: MultiSte
     register,
     trigger,
     setValue,
-    handleSubmit,
-    formState: { errors, isSubmitting },
-  } = useForm<QuoteFormValues>({
-    resolver: zodResolver(quoteFormSchema),
+    getValues,
+    setFocus,
+    control,
+    formState: { errors },
+  } = useForm<ClientEnquiryValues>({
+    resolver: zodResolver(clientEnquirySchema),
     mode: "onTouched",
+    shouldUnregister: false,
     defaultValues: {
       name: "",
       company: "",
@@ -61,15 +87,39 @@ export function MultiStepQuoteForm({ defaultService, defaultIndustry }: MultiSte
       preferredContact: CONTACT_METHOD_OPTIONS[0],
       attachmentName: "",
       privacyAccepted: false,
-      website: "",
     },
   });
 
-  const [attachmentName, setAttachmentName] = useState("");
+  const watchedValues = useWatch({ control });
+
+  const syncAttachmentField = (files: File[]) => {
+    setValue(
+      "attachmentName",
+      files.map((f) => f.name).join(", ").slice(0, 180),
+      { shouldValidate: true }
+    );
+  };
+
+  const handleAddFiles = (incoming: FileList | File[] | null) => {
+    if (!incoming || incoming.length === 0) return;
+    const { accepted, errors: fileErrors } = validateEnquiryFiles(incoming, selectedFiles);
+    setSelectedFiles(accepted);
+    syncAttachmentField(accepted);
+    setFileError(fileErrors.length > 0 ? fileErrors.join(" ") : null);
+    setManualCopyText(null);
+  };
+
+  const handleRemoveFile = (index: number) => {
+    const next = selectedFiles.filter((_, idx) => idx !== index);
+    setSelectedFiles(next);
+    syncAttachmentField(next);
+    setFileError(null);
+    setManualCopyText(null);
+  };
 
   const nextStep = async () => {
     setServerError(null);
-    const fieldsByStep: Record<1 | 2, (keyof QuoteFormValues)[]> = {
+    const fieldsByStep: Record<1 | 2, (keyof ClientEnquiryValues)[]> = {
       1: ["name", "company", "email", "telephone"],
       2: ["service", "industry", "location", "description"],
     };
@@ -79,83 +129,183 @@ export function MultiStepQuoteForm({ defaultService, defaultIndustry }: MultiSte
     }
   };
 
-  const onSubmit = async (values: QuoteFormValues) => {
+  const goToPreviousStep = () => {
     setServerError(null);
-    try {
-      const res = await fetch("/api/quote", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(values),
-      });
-      const json = await res.json();
-      if (!res.ok || !json.ok) {
-        setServerError(json.error || "Unable to submit quotation request.");
-        return;
+    setPreparedNotice(null);
+    setStep((s) => (s > 1 ? ((s - 1) as 1 | 2 | 3) : s));
+  };
+
+  /**
+   * Synchronously validates all enquiry fields without awaiting, returning the
+   * parsed QuoteFormValues if ready or navigating to & focusing the first invalid field.
+   */
+  const prepareEnquiry = (): ClientEnquiryValues | null => {
+    setServerError(null);
+    setPreparedNotice(null);
+    setManualCopyText(null);
+
+    const current = getValues();
+    const parsed = clientEnquirySchema.safeParse(current);
+    if (!parsed.success) {
+      const firstIssue = parsed.error.issues[0];
+      const fieldName = firstIssue?.path?.[0] as keyof ClientEnquiryValues | undefined;
+
+      // Trigger RHF inline error messages
+      void trigger();
+
+      if (fieldName && ["name", "company", "email", "telephone"].includes(fieldName)) {
+        setStep(1);
+        window.setTimeout(() => setFocus(fieldName), 80);
+      } else if (fieldName && ["service", "industry", "location", "description"].includes(fieldName)) {
+        setStep(2);
+        window.setTimeout(() => setFocus(fieldName), 80);
+      } else if (fieldName) {
+        window.setTimeout(() => setFocus(fieldName), 40);
       }
-      setResult({
-        deliveryMode: json.deliveryMode,
-        reference: json.reference,
-        message: json.message,
-      });
+
+      setServerError(
+        firstIssue?.message || "Please complete the required project information."
+      );
+      return null;
+    }
+
+    return parsed.data;
+  };
+
+  // Precomputed live enquiry payload whenever the current form values are valid
+  const liveParsed = clientEnquirySchema.safeParse(watchedValues);
+  const preparedEnquiry = liveParsed.success
+    ? {
+        values: liveParsed.data,
+        mailtoUrl: buildMailtoUrl(liveParsed.data, selectedFiles),
+        waUrl: buildWhatsAppUrl(liveParsed.data, selectedFiles),
+        summaryText: formatEnquiryMessage(liveParsed.data, selectedFiles),
+      }
+    : null;
+
+  const openEmailComposer = (e?: React.MouseEvent<HTMLAnchorElement | HTMLButtonElement>) => {
+    const values = prepareEnquiry();
+    if (!values) {
+      e?.preventDefault();
+      return;
+    }
+    setPreparedNotice(
+      selectedFiles.length > 0
+        ? "Review and send your enquiry in your email application. Please attach your selected document(s) manually before sending."
+        : "Review and send your enquiry in your email application."
+    );
+  };
+
+  const openWhatsAppConversation = (e?: React.MouseEvent<HTMLAnchorElement | HTMLButtonElement>) => {
+    const values = prepareEnquiry();
+    if (!values) {
+      e?.preventDefault();
+      return;
+    }
+    setPreparedNotice(
+      selectedFiles.length > 0
+        ? "Continue in WhatsApp to send your enquiry. Please attach your selected document(s) manually in the chat."
+        : "Continue in WhatsApp to send your enquiry."
+    );
+  };
+
+  const shareEnquiryWithDocuments = () => {
+    const values = prepareEnquiry();
+    if (!values) return;
+
+    // Invoke navigator.share synchronously from user interaction (zero await before call)
+    void startNativeShare(values, selectedFiles).then((outcome) => {
+      if (outcome.status === "shared") {
+        setPreparedNotice(
+          `Share sheet opened with your enquiry and ${selectedFiles.length} document${
+            selectedFiles.length === 1 ? "" : "s"
+          }. Confirm delivery directly in your chosen app.`
+        );
+      } else if (outcome.status === "cancelled") {
+        setPreparedNotice(
+          "Sharing was cancelled. You can share again, email, message via WhatsApp, or download your enquiry package below."
+        );
+      } else {
+        setServerError(outcome.message);
+      }
+    });
+  };
+
+  const downloadEnquiryPackage = async () => {
+    if (isPackaging) return;
+    const values = prepareEnquiry();
+    if (!values) return;
+
+    setIsPackaging(true);
+    try {
+      const { blob, filename } = await generateEnquiryZipBlob(values, selectedFiles);
+      triggerZipDownload(blob, filename);
+      setPreparedNotice(
+        `Your enquiry package (${filename}) has been downloaded. Attach it to your email or WhatsApp message to send.`
+      );
     } catch {
-      setServerError("Network error while submitting enquiry. Please check your connection.");
+      setServerError(
+        `Unable to generate ZIP package. Use Copy enquiry or email ${siteConfig.contact.email} directly.`
+      );
+    } finally {
+      setIsPackaging(false);
     }
   };
 
-  if (result) {
-    return (
-      <div role="status" className="border border-gunmetal bg-carbon p-8 sm:p-10 space-y-6">
-        <div className="flex items-center gap-3 text-ice">
-          <CheckCircle2 className="h-6 w-6" aria-hidden="true" />
-          <span className="tech-label">
-            {result.deliveryMode === "live"
-              ? "ENQUIRY TRANSMITTED"
-              : "VALIDATED · DEVELOPMENT MODE"}
-          </span>
-        </div>
+  const copyEnquiry = () => {
+    const values = prepareEnquiry();
+    if (!values) return;
 
-        <h3 className="font-display text-3xl font-medium text-ice">
-          Reference: {result.reference}
-        </h3>
+    const text = formatEnquiryMessage(values, selectedFiles);
+    if (
+      typeof window === "undefined" ||
+      !window.isSecureContext ||
+      !navigator.clipboard?.writeText
+    ) {
+      setManualCopyText(text);
+      setServerError("Unable to access the clipboard. Copy the message manually below.");
+      return;
+    }
 
-        <p className="text-sm leading-relaxed text-silver">{result.message}</p>
+    navigator.clipboard
+      .writeText(text)
+      .then(() => {
+        setCopied(true);
+        setPreparedNotice(
+          "Enquiry copied to your clipboard. Paste it into an email or WhatsApp message to send."
+        );
+        window.setTimeout(() => setCopied(false), 2500);
+      })
+      .catch(() => {
+        setManualCopyText(text);
+        setServerError("Unable to access the clipboard. Copy the message manually below.");
+      });
+  };
 
-        {result.deliveryMode === "development" && (
-          <p className="border-l-2 border-warning pl-4 text-xs leading-relaxed text-warning">
-            Notice: No external email was sent because live mail-relay credentials
-            (`RESEND_API_KEY`) are not configured in this environment.
-          </p>
-        )}
-
-        <button
-          type="button"
-          onClick={() => {
-            setResult(null);
-            setStep(1);
-          }}
-          className="border border-gunmetal px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-silver transition-colors hover:border-brand-cyan hover:text-brand-cyan"
-        >
-          Submit Another Enquiry
-        </button>
-      </div>
-    );
-  }
+  const canShareWithDocs = canShareFilesNatively(
+    selectedFiles,
+    preparedEnquiry?.values
+  );
 
   const labelClass = "block tech-label text-silver mb-2";
   const errorClass = "mt-1.5 text-xs text-danger";
 
   return (
     <form
-      onSubmit={handleSubmit(onSubmit)}
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (step < 3) {
+          void nextStep();
+        } else {
+          const values = prepareEnquiry();
+          if (values) {
+            window.location.href = buildMailtoUrl(values, selectedFiles);
+          }
+        }
+      }}
       noValidate
       className="border border-gunmetal bg-carbon p-6 sm:p-10 space-y-8"
     >
-      {/* Honeypot anti-spam trap */}
-      <div className="sr-only" aria-hidden="true">
-        <label htmlFor="website">Website</label>
-        <input id="website" tabIndex={-1} autoComplete="off" {...register("website")} />
-      </div>
-
       {/* Step Indicator */}
       <div className="flex items-center justify-between border-b border-gunmetal pb-5">
         <div className="flex items-center gap-2 sm:gap-4">
@@ -387,40 +537,84 @@ export function MultiStepQuoteForm({ defaultService, defaultIndustry }: MultiSte
 
             <div>
               <label htmlFor="quote-file" className={labelClass}>
-                Optional Supporting Drawing / Schedule (PDF, DWG, DXF, Image · max 10 MB)
+                Supporting Drawings / Schedules (PDF, DWG, DXF, Image · max {MAX_ENQUIRY_FILES} files, 10 MB each)
               </label>
               <label
                 htmlFor="quote-file"
-                className="flex cursor-pointer items-center justify-between border border-dashed border-gunmetal bg-pure px-4 py-4 text-xs text-silver transition-colors hover:border-silver"
+                onDragOver={(e) => {
+                  e.preventDefault();
+                  setIsDraggingFiles(true);
+                }}
+                onDragLeave={() => setIsDraggingFiles(false)}
+                onDrop={(e) => {
+                  e.preventDefault();
+                  setIsDraggingFiles(false);
+                  handleAddFiles(e.dataTransfer.files);
+                }}
+                className={`flex cursor-pointer items-center justify-between border border-dashed px-4 py-4 text-xs transition-colors ${
+                  isDraggingFiles
+                    ? "border-brand-cyan bg-pure/90 text-ice"
+                    : "border-gunmetal bg-pure text-silver hover:border-silver"
+                }`}
               >
                 <span className="flex items-center gap-3">
-                  <FileUp className="h-4 w-4 text-silver" aria-hidden="true" />
+                  <FileUp className="h-4 w-4 shrink-0 text-silver" aria-hidden="true" />
                   <span>
-                    {attachmentName
-                      ? `Attached: ${attachmentName}`
-                      : "Select technical drawing or room layout file"}
+                    {selectedFiles.length > 0
+                      ? `${selectedFiles.length} of ${MAX_ENQUIRY_FILES} documents selected — drag & drop or browse to add`
+                      : "Drag & drop files here or browse (PDF, DWG, DXF, JPG, PNG, WEBP)"}
                   </span>
                 </span>
-                <span className="tech-label text-steel">BROWSE</span>
+                <span className="tech-label shrink-0 text-steel">BROWSE</span>
               </label>
               <input
                 id="quote-file"
                 type="file"
+                multiple
                 accept=".pdf,.dwg,.dxf,.png,.jpg,.jpeg,.webp"
                 className="sr-only"
                 onChange={(e) => {
-                  const file = e.target.files?.[0];
-                  if (file) {
-                    setAttachmentName(file.name);
-                    setValue("attachmentName", file.name, { shouldValidate: true });
-                    setValue("attachmentSize", file.size, { shouldValidate: true });
-                  }
+                  handleAddFiles(e.target.files);
+                  e.target.value = "";
                 }}
               />
-              {errors.attachmentSize && (
+
+              {fileError && (
                 <p role="alert" className={errorClass}>
-                  Maximum supported file size is 10 MB.
+                  {fileError}
                 </p>
+              )}
+
+              {selectedFiles.length > 0 && (
+                <div className="mt-3 space-y-2">
+                  <ul className="divide-y divide-gunmetal border border-gunmetal bg-pure">
+                    {selectedFiles.map((file, idx) => (
+                      <li
+                        key={`${file.name}-${file.size}`}
+                        className="flex items-center justify-between gap-3 px-3.5 py-2.5 text-xs"
+                      >
+                        <span className="truncate text-ice">{file.name}</span>
+                        <span className="flex shrink-0 items-center gap-3">
+                          <span className="font-mono text-[11px] text-steel">
+                            {formatFileSize(file.size)}
+                          </span>
+                          <button
+                            type="button"
+                            aria-label={`Remove ${file.name}`}
+                            onClick={() => handleRemoveFile(idx)}
+                            className="inline-flex h-7 w-7 items-center justify-center border border-gunmetal text-silver transition-colors hover:border-danger hover:text-danger"
+                          >
+                            <X className="h-3.5 w-3.5" aria-hidden="true" />
+                          </button>
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="text-[11px] leading-relaxed text-steel">
+                    Documents remain locally on your device. Attach them manually in Email or
+                    WhatsApp, or bundle everything with Download Enquiry Package.
+                  </p>
+                </div>
               )}
             </div>
 
@@ -457,45 +651,198 @@ export function MultiStepQuoteForm({ defaultService, defaultIndustry }: MultiSte
         </div>
       )}
 
-      {/* Navigation Footer */}
-      <div className="flex items-center justify-between border-t border-gunmetal pt-6">
-        {step > 1 ? (
-          <button
-            type="button"
-            onClick={() => setStep((s) => (s > 1 ? ((s - 1) as 1 | 2 | 3) : s))}
-            className="inline-flex items-center gap-2 border border-gunmetal px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-silver transition-colors hover:border-brand-cyan hover:text-brand-cyan"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Back</span>
-          </button>
-        ) : (
-          <span className="tech-label text-steel">UK COMMERCIAL &amp; INDUSTRIAL</span>
-        )}
+      {preparedNotice && (
+        <div
+          role="status"
+          className="border border-brand-cyan/45 bg-pure px-4 py-3 text-xs leading-relaxed text-ice"
+        >
+          <p>{preparedNotice}</p>
+          <p className="mt-1.5 text-silver/85">
+            Direct contacts:{" "}
+            <a href={siteConfig.contact.emailHref} className="text-brand-cyan underline">
+              {siteConfig.contact.email}
+            </a>{" "}
+            ·{" "}
+            <a href={siteConfig.contact.telephoneHref} className="text-brand-cyan underline">
+              {siteConfig.contact.telephone}
+            </a>
+          </p>
+        </div>
+      )}
 
+      {/* Navigation Footer & Final Action Area */}
+      <div className="space-y-3 border-t border-gunmetal pt-6">
         {step < 3 ? (
-          <button
-            type="button"
-            onClick={nextStep}
-            className="inline-flex items-center gap-2 border border-ice bg-ice px-6 py-3 font-mono text-xs uppercase tracking-[0.14em] text-pure transition-colors hover:bg-transparent hover:text-brand-cyan"
-          >
-            <span>Continue</span>
-            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-          </button>
-        ) : (
-          <button
-            type="submit"
-            disabled={isSubmitting}
-            className="inline-flex items-center gap-2 border border-ice bg-ice px-6 py-3 font-mono text-xs uppercase tracking-[0.14em] text-pure transition-colors hover:bg-transparent hover:text-brand-cyan disabled:opacity-50"
-          >
-            {isSubmitting ? (
-              <>
-                <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />
-                <span>Validating...</span>
-              </>
+          <div className="flex items-center justify-between gap-3">
+            {step > 1 ? (
+              <button
+                type="button"
+                onClick={() => setStep((s) => (s > 1 ? ((s - 1) as 1 | 2 | 3) : s))}
+                className="inline-flex min-h-[48px] items-center gap-2 border border-gunmetal px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-silver transition-colors hover:border-brand-cyan hover:text-brand-cyan"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Back</span>
+              </button>
             ) : (
-              <span>Submit Enquiry</span>
+              <span className="tech-label text-steel">UK COMMERCIAL &amp; INDUSTRIAL</span>
             )}
-          </button>
+
+            <button
+              type="button"
+              onClick={nextStep}
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 border border-ice bg-ice px-6 py-3 font-mono text-xs uppercase tracking-[0.14em] text-pure transition-colors hover:bg-transparent hover:text-brand-cyan"
+            >
+              <span>Continue</span>
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+          </div>
+        ) : (
+          <div className="space-y-3">
+            <p className="text-xs leading-relaxed text-steel">
+              Your preferred application will open with your completed enquiry ready to review and
+              send. Official destinations:{" "}
+              <span className="text-silver">{siteConfig.contact.email}</span> ·{" "}
+              <span className="text-silver">{siteConfig.contact.telephoneIntl}</span>
+            </p>
+
+            {/* Primary Native Share when documents are selected and supported */}
+            {canShareWithDocs && (
+              <button
+                type="button"
+                onClick={shareEnquiryWithDocuments}
+                className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 border border-ice bg-ice px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] text-pure transition-colors hover:bg-white"
+              >
+                <Share2 className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span>Share enquiry with documents</span>
+              </button>
+            )}
+
+            {/* Equal-width Email & WhatsApp actions (real anchors when validated, button validation trigger otherwise) */}
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {preparedEnquiry ? (
+                <a
+                  href={preparedEnquiry.mailtoUrl}
+                  onClick={openEmailComposer}
+                  className={`inline-flex min-h-[48px] w-full items-center justify-center gap-2 border px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] transition-colors ${
+                    canShareWithDocs
+                      ? "border-gunmetal bg-pure/70 text-ice hover:border-silver/60 hover:bg-pure"
+                      : "border-ice bg-ice text-pure hover:bg-white"
+                  }`}
+                >
+                  <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>{canShareWithDocs ? "Email" : "Send via Email"}</span>
+                </a>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => openEmailComposer()}
+                  className={`inline-flex min-h-[48px] w-full items-center justify-center gap-2 border px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] transition-colors ${
+                    canShareWithDocs
+                      ? "border-gunmetal bg-pure/70 text-ice hover:border-silver/60 hover:bg-pure"
+                      : "border-ice bg-ice text-pure hover:bg-white"
+                  }`}
+                >
+                  <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>{canShareWithDocs ? "Email" : "Send via Email"}</span>
+                </button>
+              )}
+
+              {preparedEnquiry ? (
+                <a
+                  href={preparedEnquiry.waUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={openWhatsAppConversation}
+                  className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 border border-gunmetal bg-pure/70 px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] text-ice transition-colors hover:border-silver/60 hover:bg-pure"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="h-4 w-4 shrink-0 text-[#25D366]"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1-2.41.26-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2.01.89 2.16.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.31.38-.44.51-.14.14-.3.3-.13.59.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z" />
+                  </svg>
+                  <span>{canShareWithDocs ? "WhatsApp" : "Send via WhatsApp"}</span>
+                </a>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => openWhatsAppConversation()}
+                  className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 border border-gunmetal bg-pure/70 px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] text-ice transition-colors hover:border-silver/60 hover:bg-pure"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="h-4 w-4 shrink-0 text-[#25D366]"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1-2.41.26-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2.01.89 2.16.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.31.38-.44.51-.14.14-.3.3-.13.59.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z" />
+                  </svg>
+                  <span>{canShareWithDocs ? "WhatsApp" : "Send via WhatsApp"}</span>
+                </button>
+              )}
+            </div>
+
+            {/* Downloadable ZIP Enquiry Package */}
+            <button
+              type="button"
+              disabled={isPackaging}
+              onClick={() => void downloadEnquiryPackage()}
+              className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 border border-gunmetal bg-pure/45 px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] text-silver transition-colors hover:border-brand-cyan hover:text-brand-cyan disabled:opacity-50"
+            >
+              <Download className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span>
+                {isPackaging ? "Preparing enquiry package..." : "Download enquiry package"}
+              </span>
+            </button>
+
+            {/* Utility row: Back / Copy enquiry */}
+            <div className="flex items-center justify-between gap-3 pt-1">
+              <button
+                type="button"
+                onClick={goToPreviousStep}
+                className="inline-flex min-h-[48px] items-center gap-2 border border-gunmetal px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-silver transition-colors hover:border-brand-cyan hover:text-brand-cyan"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Back</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={copyEnquiry}
+                className="inline-flex min-h-[48px] items-center justify-center gap-2 border border-gunmetal px-4 py-3 font-mono text-xs uppercase tracking-[0.12em] text-silver transition-colors hover:border-brand-cyan hover:text-brand-cyan"
+              >
+                {copied ? (
+                  <>
+                    <Check className="h-3.5 w-3.5 text-brand-cyan" aria-hidden="true" />
+                    <span>Enquiry copied</span>
+                  </>
+                ) : (
+                  <>
+                    <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>Copy enquiry</span>
+                  </>
+                )}
+              </button>
+            </div>
+
+            {manualCopyText && (
+              <div className="space-y-2 border border-gunmetal bg-pure p-3">
+                <label htmlFor="manual-copy-enquiry" className="tech-label text-steel">
+                  SELECT AND COPY MANUALLY
+                </label>
+                <textarea
+                  id="manual-copy-enquiry"
+                  readOnly
+                  rows={6}
+                  value={manualCopyText}
+                  onFocus={(e) => e.currentTarget.select()}
+                  className="w-full border border-gunmetal bg-charcoal p-2.5 font-mono text-xs text-ice focus:border-brand-cyan focus:outline-none"
+                />
+              </div>
+            )}
+          </div>
         )}
       </div>
     </form>

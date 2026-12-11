@@ -12,6 +12,8 @@ export const siteConfig = {
     telephone: "07495 786293",
     telephoneIntl: "+44 7495 786293",
     telephoneHref: "tel:+447495786293",
+    whatsappNumber: "447495786293",
+    whatsappHref: "https://wa.me/447495786293",
     address: "United Kingdom (Registered office details pending client confirmation)",
     serviceCoverage:
       "Commercial and industrial refrigeration engineering across the United Kingdom",
