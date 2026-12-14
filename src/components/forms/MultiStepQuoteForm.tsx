@@ -473,6 +473,77 @@ export function MultiStepQuoteForm({ defaultService, defaultIndustry }: MultiSte
               )}
             </div>
 
+            {watchedValues?.service === "Remote Chillers" && (
+              <>
+                <div>
+                  <label htmlFor="quote-cabinet-type" className={labelClass}>
+                    Cabinet Type (Optional)
+                  </label>
+                  <input
+                    id="quote-cabinet-type"
+                    type="text"
+                    placeholder="e.g. Open-front / Glass-door multideck"
+                    className="w-full border border-gunmetal bg-pure px-4 py-3 text-sm text-ice placeholder:text-steel focus:border-ice focus-visible:outline-2 focus-visible:outline-brand-cyan focus:outline-none"
+                    {...register("cabinetType")}
+                  />
+                </div>
+                <div>
+                  <label htmlFor="quote-cabinet-qty" className={labelClass}>
+                    Number of Cabinets / Length (Optional)
+                  </label>
+                  <input
+                    id="quote-cabinet-qty"
+                    type="text"
+                    placeholder="e.g. 4 cabinets / 10m run"
+                    className="w-full border border-gunmetal bg-pure px-4 py-3 text-sm text-ice placeholder:text-steel focus:border-ice focus-visible:outline-2 focus-visible:outline-brand-cyan focus:outline-none"
+                    {...register("cabinetQuantity")}
+                  />
+                </div>
+              </>
+            )}
+
+            {(watchedValues?.service === "Cold Rooms" ||
+              watchedValues?.service === "Cold Room Solutions") && (
+              <>
+                <div>
+                  <label htmlFor="quote-coldroom-type" className={labelClass}>
+                    Cold Room Type (Optional)
+                  </label>
+                  <input
+                    id="quote-coldroom-type"
+                    type="text"
+                    placeholder="e.g. Walk-in Chiller / Walk-in Freezer"
+                    className="w-full border border-gunmetal bg-pure px-4 py-3 text-sm text-ice placeholder:text-steel focus:border-ice focus-visible:outline-2 focus-visible:outline-brand-cyan focus:outline-none"
+                    {...register("coldRoomType")}
+                  />
+                </div>
+                <div>
+                  <label htmlFor="quote-room-dims" className={labelClass}>
+                    Approximate Dimensions (Optional)
+                  </label>
+                  <input
+                    id="quote-room-dims"
+                    type="text"
+                    placeholder="e.g. 4m x 3m x 2.4m"
+                    className="w-full border border-gunmetal bg-pure px-4 py-3 text-sm text-ice placeholder:text-steel focus:border-ice focus-visible:outline-2 focus-visible:outline-brand-cyan focus:outline-none"
+                    {...register("roomDimensions")}
+                  />
+                </div>
+                <div className="sm:col-span-2">
+                  <label htmlFor="quote-target-temp" className={labelClass}>
+                    Required Operating Temperature (Optional)
+                  </label>
+                  <input
+                    id="quote-target-temp"
+                    type="text"
+                    placeholder="e.g. +2°C to +4°C / -18°C to -22°C"
+                    className="w-full border border-gunmetal bg-pure px-4 py-3 text-sm text-ice placeholder:text-steel focus:border-ice focus-visible:outline-2 focus-visible:outline-brand-cyan focus:outline-none"
+                    {...register("targetTemperature")}
+                  />
+                </div>
+              </>
+            )}
+
             <div className="sm:col-span-2">
               <label htmlFor="quote-description" className={labelClass}>
                 Project Brief &amp; Temperature Requirements *

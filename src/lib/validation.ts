@@ -1,12 +1,16 @@
 import { z } from "zod";
 
 export const SERVICE_OPTIONS = [
+  "Remote Chillers",
+  "Cold Rooms",
+  "Refrigeration Engineering",
   "Commercial Refrigeration",
   "Industrial Refrigeration",
   "Cold Room Solutions",
   "Installation and Commissioning",
   "Service and Maintenance",
   "Energy Efficiency",
+  "General Enquiry",
 ] as const;
 
 export const INDUSTRY_OPTIONS = [
@@ -49,6 +53,12 @@ export const quoteFormSchema = z.object({
     .trim()
     .min(15, "Please provide a brief summary of your cooling or cold-room requirements.")
     .max(3000),
+  // Optional solution-specific fields
+  cabinetType: z.string().trim().max(120).optional(),
+  cabinetQuantity: z.string().trim().max(80).optional(),
+  coldRoomType: z.string().trim().max(120).optional(),
+  roomDimensions: z.string().trim().max(120).optional(),
+  targetTemperature: z.string().trim().max(80).optional(),
   // Step 3
   timeline: z.enum(TIMELINE_OPTIONS),
   preferredContact: z.enum(CONTACT_METHOD_OPTIONS),

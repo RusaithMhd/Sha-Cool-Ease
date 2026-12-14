@@ -1,11 +1,10 @@
 export const siteConfig = {
   brandName: "SHA CoolEase LTD",
   legalName: "SHA CoolEase LTD",
-  tagline: "ENGINEERING BELOW ZERO.",
+  tagline: "Engineering Below Zero.",
   domain: process.env.NEXT_PUBLIC_SITE_URL || "https://shacoolease.co.uk",
   market: "United Kingdom",
   locale: "en-GB",
-  // Official corporate and sales contact details
   contact: {
     email: "sales@shacoolease.co.uk",
     emailHref: "mailto:sales@shacoolease.co.uk",
@@ -19,11 +18,46 @@ export const siteConfig = {
       "Commercial and industrial refrigeration engineering across the United Kingdom",
   },
   navLinks: [
-    { label: "About", href: "/about" },
-    { label: "Services", href: "/services", hasMegaMenu: true },
+    { label: "Home", href: "/" },
+    {
+      label: "Remote Chillers",
+      href: "/remote-chillers",
+      children: [
+        { label: "Remote Chiller Overview", href: "/remote-chillers" },
+        { label: "Remote Multideck Chillers", href: "/remote-chillers#cabinet-configurations" },
+        { label: "Supermarket & Retail Display", href: "/remote-chillers#supermarket-retail" },
+        { label: "Remote Condensing Systems", href: "/remote-chillers#condensing-systems" },
+        { label: "Installation & Commissioning", href: "/services/installation" },
+      ],
+    },
+    {
+      label: "Cold Rooms",
+      href: "/cold-rooms",
+      children: [
+        { label: "Cold Room Overview", href: "/cold-rooms" },
+        { label: "Walk-in Chillers", href: "/cold-rooms#walk-in-chillers" },
+        { label: "Walk-in Freezers", href: "/cold-rooms#walk-in-freezers" },
+        { label: "Modular & Bespoke Cold Rooms", href: "/cold-rooms#modular-bespoke" },
+        { label: "Panels, Doors & Equipment", href: "/cold-rooms#panels-doors" },
+        { label: "Monoblock & Split Systems", href: "/cold-rooms#monoblock-split" },
+      ],
+    },
+    {
+      label: "Engineering",
+      href: "/engineering",
+      children: [
+        { label: "Engineering Overview", href: "/engineering" },
+        { label: "All Services Overview", href: "/services" },
+        { label: "Commercial Refrigeration", href: "/services/commercial-refrigeration" },
+        { label: "Industrial Refrigeration", href: "/services/industrial-refrigeration" },
+        { label: "Installation & Commissioning", href: "/services/installation" },
+        { label: "Service & Maintenance", href: "/services/maintenance" },
+        { label: "Energy Efficiency", href: "/services/energy-efficiency" },
+      ],
+    },
     { label: "Industries", href: "/industries" },
     { label: "Projects", href: "/projects" },
-    { label: "Insights", href: "/insights" },
+    { label: "About", href: "/about" },
     { label: "Contact", href: "/contact" },
   ],
 } as const;

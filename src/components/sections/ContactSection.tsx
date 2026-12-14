@@ -1,6 +1,6 @@
 "use client";
 
-import { RevealText } from "@/components/animations/RevealText";
+import { Mail, MessageSquare, Phone } from "lucide-react";
 import { MultiStepQuoteForm } from "@/components/forms/MultiStepQuoteForm";
 import { siteConfig } from "@/config/site";
 
@@ -12,52 +12,76 @@ export function ContactSection() {
       className="border-t border-gunmetal bg-pure section-space"
     >
       <div className="container-editorial">
-        <div className="grid grid-cols-1 gap-14 lg:grid-cols-12">
-          <div className="space-y-10 lg:col-span-5">
-            <RevealText>
-              <p className="tech-label text-steel">11 / PROJECT INITIATION</p>
-              <h2 className="display-section mt-4 text-ice">
-                Let&apos;s Engineer
-                <br />
-                What&apos;s Next.
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+          <div className="space-y-6 lg:col-span-5">
+            <div className="space-y-3">
+              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-brand-blue">
+                Project Consultation
+              </p>
+              <h2 className="display-section text-ice">
+                Let&apos;s Discuss Your Refrigeration Project
               </h2>
-            </RevealText>
+              <p className="body text-silver">
+                Whether you require remote chillers, a complete cold room installation or
+                specialist refrigeration engineering support, contact our team to discuss your
+                requirements.
+              </p>
+            </div>
 
-            <p className="body max-w-md text-silver/85 leading-[1.7]">
-              Discuss your refrigeration requirements with our team. Share your room dimensions,
-              cooling duty or servicing needs to receive a structured engineering response.
-            </p>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href={siteConfig.contact.telephoneHref}
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-[6px] border border-gunmetal bg-charcoal px-4 py-2 text-sm font-semibold text-ice transition-colors hover:border-brand-blue hover:text-brand-blue"
+              >
+                <Phone className="h-4 w-4 text-brand-blue" aria-hidden="true" />
+                <span>Call Our Team</span>
+              </a>
+              <a
+                href={siteConfig.contact.emailHref}
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-[6px] border border-gunmetal bg-charcoal px-4 py-2 text-sm font-semibold text-ice transition-colors hover:border-brand-blue hover:text-brand-blue"
+              >
+                <Mail className="h-4 w-4 text-brand-blue" aria-hidden="true" />
+                <span>Email Us</span>
+              </a>
+              <a
+                href={siteConfig.contact.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-[6px] border border-gunmetal bg-charcoal px-4 py-2 text-sm font-semibold text-ice transition-colors hover:border-brand-blue hover:text-brand-blue"
+              >
+                <MessageSquare className="h-4 w-4 text-[#16A34A]" aria-hidden="true" />
+                <span>WhatsApp</span>
+              </a>
+            </div>
 
-            <div className="space-y-5 border-t border-gunmetal/50 pt-8 body text-silver/85">
+            <div className="space-y-4 border-t border-gunmetal pt-6 text-sm text-silver">
               <div>
-                <span className="tech-label text-steel tracking-[0.08em]">CORPORATE ENTITY</span>
-                <p className="mt-2 text-ice">{siteConfig.legalName} · United Kingdom</p>
+                <span className="block text-xs font-semibold uppercase tracking-wider text-steel">
+                  Sales Email
+                </span>
+                <a
+                  href={siteConfig.contact.emailHref}
+                  className="mt-1 inline-block font-medium text-ice hover:text-brand-blue hover:underline"
+                >
+                  {siteConfig.contact.email}
+                </a>
               </div>
               <div>
-                <span className="tech-label text-steel tracking-[0.08em]">SALES EMAIL</span>
-                <p className="mt-2 text-ice">
-                  <a
-                    href={siteConfig.contact.emailHref}
-                    className="transition-colors hover:text-brand-cyan hover:underline"
-                  >
-                    {siteConfig.contact.email}
-                  </a>
-                </p>
+                <span className="block text-xs font-semibold uppercase tracking-wider text-steel">
+                  UK Telephone &amp; WhatsApp
+                </span>
+                <a
+                  href={siteConfig.contact.telephoneHref}
+                  className="mt-1 inline-block font-medium text-ice hover:text-brand-blue hover:underline"
+                >
+                  {siteConfig.contact.telephone} ({siteConfig.contact.telephoneIntl})
+                </a>
               </div>
               <div>
-                <span className="tech-label text-steel tracking-[0.08em]">TELEPHONE</span>
-                <p className="mt-2 text-ice">
-                  <a
-                    href={siteConfig.contact.telephoneHref}
-                    className="transition-colors hover:text-brand-cyan hover:underline"
-                  >
-                    {siteConfig.contact.telephone}
-                  </a>
-                </p>
-              </div>
-              <div>
-                <span className="tech-label text-steel tracking-[0.08em]">SERVICE COVERAGE</span>
-                <p className="mt-2 text-silver/80">{siteConfig.contact.serviceCoverage}</p>
+                <span className="block text-xs font-semibold uppercase tracking-wider text-steel">
+                  Service Area
+                </span>
+                <p className="mt-1 text-silver">{siteConfig.contact.serviceCoverage}</p>
               </div>
             </div>
           </div>
