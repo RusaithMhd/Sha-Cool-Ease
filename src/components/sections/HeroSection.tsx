@@ -1,271 +1,159 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowRight } from "lucide-react";
-import { MagneticButton } from "@/components/animations/MagneticButton";
-import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { HeroTechnicalGrid } from "@/components/hero/HeroTechnicalGrid";
+import { HeroProduct } from "@/components/hero/HeroProduct";
 
-const ENGINEERING_POINTS = [
+const HERO_DIVISIONS = [
   {
-    id: "compression-core",
-    label: "Compression Core",
-    detail: "Twin-screw compressor housing",
-    desktop: { left: "61.5%", top: "46%" },
-    mobile: { left: "49%", top: "48%" },
-    align: "center" as const,
+    number: "01",
+    title: "REMOTE CHILLERS",
+    href: "/remote-chillers",
   },
   {
-    id: "drive-motor",
-    label: "Drive Motor",
-    detail: "Electric motor assembly",
-    desktop: { left: "83%", top: "49%" },
-    mobile: { left: "70%", top: "49%" },
-    align: "right" as const,
+    number: "02",
+    title: "COLD ROOMS",
+    href: "/cold-rooms",
   },
   {
-    id: "refrigerant-circuit",
-    label: "Refrigeration Circuit",
-    detail: "Visible copper and steel pipework",
-    desktop: { left: "80.5%", top: "30%" },
-    mobile: { left: "31%", top: "34%" },
-    align: "right" as const,
+    number: "03",
+    title: "ENGINEERING",
+    href: "/engineering",
   },
 ] as const;
 
 export function HeroSection() {
-  const reduced = useReducedMotion();
-  const [pointer, setPointer] = useState({ x: 0, y: 0 });
-  const [activePoint, setActivePoint] = useState<string | null>(null);
-  const sectionRef = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    if (reduced) return;
-    const el = sectionRef.current;
-    if (!el) return;
-
-    const onMove = (e: MouseEvent) => {
-      const rect = el.getBoundingClientRect();
-      const nx = (e.clientX - rect.left) / rect.width - 0.5;
-      const ny = (e.clientY - rect.top) / rect.height - 0.5;
-      setPointer({ x: nx, y: ny });
-    };
-    el.addEventListener("mousemove", onMove, { passive: true });
-    return () => el.removeEventListener("mousemove", onMove);
-  }, [reduced]);
-
-  const renderEngineeringPoints = (mobile = false) => (
-    <div aria-label="Visible compressor components" className="pointer-events-none absolute inset-0">
-      {ENGINEERING_POINTS.map((point) => {
-        const isOpen = activePoint === point.id;
-        const position = mobile ? point.mobile : point.desktop;
-        const tooltipId = `hero-point-${point.id}${mobile ? "-mobile" : ""}`;
-        const tooltipPos =
-          !mobile && point.align === "right"
-            ? "right-0 translate-x-0"
-            : "left-1/2 -translate-x-1/2";
-
-        return (
-          <button
-            key={point.id}
-            type="button"
-            aria-label={`${point.label}: ${point.detail}`}
-            aria-describedby={tooltipId}
-            aria-expanded={isOpen}
-            aria-controls={tooltipId}
-            onFocus={() => setActivePoint(point.id)}
-            onBlur={() => {
-              setActivePoint((current) => (current === point.id ? null : current));
-            }}
-            onClick={() => setActivePoint((current) => (current === point.id ? null : point.id))}
-            onKeyDown={(event) => {
-              if (event.key === "Escape") setActivePoint(null);
-            }}
-            style={{ left: position.left, top: position.top }}
-            className="group pointer-events-auto absolute z-20 grid h-11 w-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
-          >
-            <span className="relative grid h-5 w-5 place-items-center rounded-full border border-brand-cyan/45 bg-pure/70 transition-colors duration-200 group-hover:border-brand-cyan group-focus-visible:border-brand-cyan">
-              <span className="hero-hotspot-pulse absolute inset-0 rounded-full border border-brand-cyan/50" />
-              <span className="relative h-1.5 w-1.5 rounded-full bg-brand-cyan transition-transform duration-200 group-hover:scale-125 group-focus-visible:scale-125" />
-            </span>
-            <span
-              id={tooltipId}
-              className={`pointer-events-none absolute top-[calc(100%-2px)] z-30 w-[min(12.5rem,calc(100vw-2.5rem))] border border-gunmetal bg-pure/95 px-3 py-2 text-left backdrop-blur-sm transition-[opacity,transform] duration-200 ${tooltipPos} ${
-                isOpen
-                  ? "translate-y-1 opacity-100"
-                  : "translate-y-0 opacity-0 group-hover:translate-y-1 group-hover:opacity-100"
-              }`}
-            >
-              <span className="block font-mono text-[10px] font-medium uppercase leading-tight tracking-[0.12em] text-ice">
-                {point.label}
-              </span>
-              <span className="mt-1 block text-[11px] leading-snug text-silver/90">
-                {point.detail}
-              </span>
-            </span>
-          </button>
-        );
-      })}
-    </div>
-  );
-
   return (
     <section
-      ref={sectionRef}
-      aria-label="SHA CoolEase LTD refrigeration engineering"
-      className="hero-engineering relative isolate flex min-h-[100svh] flex-col justify-between overflow-x-clip bg-pure pt-24 pb-6 sm:pt-28 sm:pb-7 lg:min-h-[max(100svh,760px)] lg:pt-28 lg:pb-8"
+      aria-label="SHA CoolEase LTD Engineering Below Zero"
+      className="relative isolate flex flex-col justify-between overflow-hidden border-b border-[#DCE5E8] bg-pure lg:min-h-[calc(100svh-111px)]"
     >
-      {/* Subtle studio atmosphere spanning the full hero behind the blended equipment */}
+      {/* Layer 1 & 2: Clean derived studio environment masked into pure white */}
       <div
         aria-hidden="true"
-        className="hero-atmospheric-bg pointer-events-none absolute inset-0"
-      />
-      <div
-        aria-hidden="true"
-        className="hero-tech-grid pointer-events-none absolute inset-0"
-      />
+        className="hero-anim-bg pointer-events-none absolute inset-0"
+      >
+        <Image
+          src="/assets/logo/hero/studio-background-clean.webp"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-bottom opacity-85"
+        />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(180deg, #FFFFFF 0%, rgba(255,255,255,0.88) 32%, rgba(247,249,250,0.45) 72%, rgba(247,249,250,0.92) 100%)",
+          }}
+        />
+      </div>
 
-      {/* Main balanced 42:58 editorial + equipment composition */}
-      <div className="container-editorial relative z-10 my-auto w-full py-6 lg:py-8">
-        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,42fr)_minmax(0,58fr)] lg:gap-8 xl:gap-12">
-          {/* Left editorial column (42%) */}
-          <div className="max-w-[540px]">
-            <p className="hero-copy-arrive tech-label mb-5 inline-flex items-center gap-2.5 text-brand-cyan">
-              <span aria-hidden="true" className="h-px w-6 bg-brand-cyan/70" />
-              <span>UK / Precision Refrigeration</span>
-            </p>
+      {/* Layer 3: Subtle technical construction grid & microcopy */}
+      <HeroTechnicalGrid />
 
-            <h1 className="hero-title-reveal display-hero text-ice">
-              Engineering
-              <br />
-              below zero.
-            </h1>
+      {/* Main layered composition */}
+      <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-1 flex-col justify-center px-4 pt-6 pb-5 sm:px-8 lg:px-12 lg:pt-5 lg:pb-4">
+        {/* Technical Eyebrow */}
+        <p className="hero-anim-bg text-center font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-[#60747D] sm:text-xs">
+          COMMERCIAL &amp; INDUSTRIAL REFRIGERATION / UK
+        </p>
 
-            {/* Mobile compressor stage */}
-            <div className="hero-image-arrive relative mx-auto mt-6 aspect-[10/9] w-full max-w-[520px] lg:hidden">
-              <div
-                className="relative h-full w-full"
-                style={{
-                  maskImage:
-                    "radial-gradient(ellipse 68% 64% at 50% 50%, black 42%, transparent 98%)",
-                  WebkitMaskImage:
-                    "radial-gradient(ellipse 68% 64% at 50% 50%, black 42%, transparent 98%)",
-                }}
-              >
-                <Image
-                  src="/assets/images/hero/hero-refrigeration-compressor-mobile.webp"
-                  alt="Twin-screw refrigeration compressor package with electric motor, separator vessel and connected pipework"
-                  fill
-                  preload
-                  sizes="(max-width: 639px) calc(100vw - 40px), (max-width: 1023px) calc(100vw - 64px), 1px"
-                  className="object-contain object-center"
-                />
-              </div>
-              {renderEngineeringPoints(true)}
-            </div>
-
-            <p className="hero-copy-arrive hero-copy-arrive--body body-lg mt-6 max-w-[42ch] text-silver/90 sm:mt-7">
-              Precision-built refrigeration systems for demanding commercial and industrial
-              environments. Engineered for reliability, thermal stability and operational
-              efficiency.
-            </p>
-
-            <div className="hero-copy-arrive hero-copy-arrive--actions mt-7 flex flex-col items-start gap-4 sm:mt-9 sm:flex-row sm:items-center sm:gap-6">
-              <MagneticButton
-                href="#compressor-experience"
-                variant="primary"
-                className="min-w-[200px] focus-visible:outline-offset-4"
-              >
-                Explore our systems
-              </MagneticButton>
-              <Link
-                href="/contact"
-                className="group inline-flex min-h-11 items-center gap-2 border-b border-border-strong pb-1 text-[14px] font-medium text-silver/85 transition-colors duration-200 hover:border-brand-cyan hover:text-brand-cyan focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-cyan"
-              >
-                <span>Discuss your project</span>
-                <ArrowRight
-                  className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
-                  aria-hidden="true"
-                />
-              </Link>
-            </div>
-          </div>
-
-          {/* Right equipment stage (58%) — crops left empty padding while keeping original asset & locked hotspots */}
-          <div
-            aria-label="Compressor equipment visual"
-            className="relative hidden w-full lg:block"
+        {/* Layer 4: Oversized Mixed-Weight Display Headline */}
+        <h1 className="mt-2 text-center select-none lg:mt-1.5">
+          <span
+            className="hero-anim-bold block font-display font-extrabold uppercase text-[#14232B]"
             style={{
-              transform: reduced
-                ? "none"
-                : `translate3d(${pointer.x * -8}px, ${pointer.y * -5}px, 0)`,
-              transition: reduced ? "none" : "transform 600ms cubic-bezier(0.22, 1, 0.36, 1)",
+              fontSize: "clamp(2.35rem, min(7vw, 10.5vh), 7.25rem)",
+              letterSpacing: "-0.055em",
+              lineHeight: 0.92,
             }}
           >
-            {/* Feathered image layer (all 4 edges fade seamlessly to transparent before box boundary) */}
-            <div
-              className="hero-image-arrive relative mx-auto aspect-[16/11] w-full max-w-[820px] overflow-hidden"
-              style={{
-                maskImage:
-                  "radial-gradient(ellipse 72% 68% at 52% 50%, black 48%, transparent 96%)",
-                WebkitMaskImage:
-                  "radial-gradient(ellipse 72% 68% at 52% 50%, black 48%, transparent 96%)",
-              }}
+            ENGINEERING
+          </span>
+          <span
+            className="hero-anim-slim block font-display font-extralight uppercase text-[#104A5A]"
+            style={{
+              fontSize: "clamp(2.65rem, min(7.9vw, 11.8vh), 8.25rem)",
+              letterSpacing: "-0.04em",
+              lineHeight: 0.94,
+            }}
+          >
+            BELOW ZERO.
+          </span>
+        </h1>
+
+        {/* Layer 5: Foreground Transparent Remote Chiller (controlled overlap on lower BELOW ZERO. edge) */}
+        <div className="relative z-20 mt-4 w-full sm:mt-4 lg:-mt-3 xl:-mt-5">
+          <HeroProduct />
+        </div>
+
+        {/* Supporting Copy & Primary / Secondary CTAs */}
+        <div className="hero-anim-actions relative z-20 mx-auto mt-5 flex max-w-3xl flex-col items-center text-center lg:mt-3">
+          <p className="text-base font-semibold tracking-[-0.01em] text-[#14232B] sm:text-lg">
+            Remote Chillers. Cold Rooms. Precision Engineering.
+          </p>
+          <p className="mt-1 max-w-xl text-sm leading-relaxed text-[#52656E] sm:text-[15px]">
+            Complete refrigeration solutions engineered for commercial and industrial businesses
+            across the United Kingdom.
+          </p>
+
+          <div className="mt-4 flex w-full flex-col items-stretch justify-center gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-4">
+            <Link
+              href="#core-solutions"
+              className="hero-cta-sweep group relative inline-flex min-h-[48px] items-center justify-between overflow-hidden rounded-[4px] bg-[#104A5A] font-display text-[14px] font-bold uppercase tracking-[0.06em] text-white shadow-sm transition-all duration-200 ease-[cubic-bezier(0.4,0,0.2,1)] hover:bg-[#0D3C49] hover:shadow-md active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#104A5A] sm:justify-center"
             >
-              <div
-                className="absolute aspect-video"
-                style={{
-                  width: "164%",
-                  right: "-1%",
-                  top: "50%",
-                  transform: "translateY(-52%)",
-                }}
-              >
-                <Image
-                  src="/assets/images/hero/hero-refrigeration-compressor.webp"
-                  alt="Twin-screw refrigeration compressor package with electric motor, separator vessel and connected pipework"
-                  fill
-                  preload
-                  sizes="(min-width: 1440px) 1300px, (min-width: 1024px) 92vw, 1px"
-                  className="object-contain object-center"
+              <span className="px-6 py-3">Explore Solutions</span>
+              <span className="flex h-[48px] w-12 shrink-0 items-center justify-center border-l border-white/15 bg-black/10">
+                <ArrowUpRight
+                  className="h-4 w-4 transition-transform duration-200 ease-[cubic-bezier(0.4,0,0.2,1)] group-hover:translate-x-1 group-hover:-translate-y-1"
+                  aria-hidden="true"
                 />
-              </div>
-            </div>
-            {/* Unblended hotspot overlay aligned identically to the inner 16:9 image frame */}
-            <div className="pointer-events-none absolute inset-0 mx-auto aspect-[16/11] w-full max-w-[820px]">
-              <div
-                className="absolute aspect-video"
-                style={{
-                  width: "164%",
-                  right: "-1%",
-                  top: "50%",
-                  transform: "translateY(-52%)",
-                }}
-              >
-                {renderEngineeringPoints(false)}
-              </div>
-            </div>
+              </span>
+            </Link>
+
+            <Link
+              href="/request-a-quote"
+              className="group inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-[4px] border border-[#104A5A] bg-pure/90 px-6 py-3 font-display text-[14px] font-bold uppercase tracking-[0.06em] text-[#104A5A] transition-colors duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] hover:bg-[#104A5A] hover:text-white active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#104A5A]"
+            >
+              <span>Request a Quote</span>
+              <ArrowRight
+                className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
+                aria-hidden="true"
+              />
+            </Link>
           </div>
         </div>
       </div>
 
-      {/* Independent bottom technical information strip aligned to container-editorial */}
-      <div className="container-editorial relative z-10 mt-6 w-full sm:mt-8">
-        <div className="flex flex-col items-start justify-between gap-3 border-t border-gunmetal/80 pt-4 sm:flex-row sm:items-center">
-          <a
-            href="#compressor-experience"
-            className="group inline-flex min-h-9 items-center gap-3 font-mono text-[11px] uppercase tracking-[0.14em] text-steel transition-colors hover:text-brand-cyan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
-          >
-            <span>Scroll to inspect the assembly</span>
-            <ArrowDown
-              className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-y-1"
-              aria-hidden="true"
-            />
-          </a>
-          <span className="tech-label text-steel">
-            Commercial / Industrial / Cold Rooms
-          </span>
+      {/* Layer 8: Bottom Three-Column Solution Navigation */}
+      <div className="relative z-20 border-t border-[#DCE5E8] bg-[#F7F9FA]/85 backdrop-blur-sm">
+        <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 divide-y divide-[#DCE5E8] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+          {HERO_DIVISIONS.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="group relative flex min-h-[56px] items-center justify-between px-5 py-3.5 transition-colors hover:bg-pure sm:px-6 lg:px-8"
+            >
+              <span className="flex items-baseline gap-3">
+                <span className="font-mono text-xs font-medium text-[#60747D] transition-colors group-hover:text-[#104A5A]">
+                  {item.number} /
+                </span>
+                <span className="font-display text-xs font-bold uppercase tracking-[0.08em] text-[#14232B] transition-colors group-hover:text-[#104A5A] sm:text-[13px]">
+                  {item.title}
+                </span>
+              </span>
+              <ArrowRight
+                className="h-4 w-4 text-[#60747D] transition-all duration-200 group-hover:translate-x-1 group-hover:text-[#104A5A]"
+                aria-hidden="true"
+              />
+              <span
+                aria-hidden="true"
+                className="absolute bottom-0 left-0 h-[2px] w-0 bg-[#104A5A] transition-all duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:w-full"
+              />
+            </Link>
+          ))}
         </div>
       </div>
     </section>

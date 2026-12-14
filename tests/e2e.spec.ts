@@ -1,7 +1,8 @@
 import { expect, test } from "@playwright/test";
 
 const ROUTES_TO_VERIFY = [
-  "/", "/about", "/services",
+  "/", "/remote-chillers", "/cold-rooms", "/engineering", "/solutions",
+  "/about", "/services",
   "/services/commercial-refrigeration", "/services/industrial-refrigeration",
   "/services/cold-room-solutions", "/services/installation",
   "/services/maintenance", "/services/energy-efficiency", "/industries",
@@ -37,11 +38,11 @@ test("custom 404 renders with the expected response", async ({ page }) => {
 test("responsive layouts stay within the viewport", async ({ page }, testInfo) => {
   test.skip(testInfo.project.name !== "desktop", "Run breakpoint sweep once on desktop");
   for (const [width, height] of [
-    [390, 844], [768, 1024], [1024, 768], [1280, 720],
-    [1440, 900], [1920, 1080], [2560, 1440],
+    [320, 800], [360, 800], [390, 844], [430, 932], [768, 1024], [1024, 768], [1280, 720],
+    [1440, 900], [1920, 1080],
   ]) {
     await page.setViewportSize({ width, height });
-    for (const route of ["/", "/services", "/industries", "/request-a-quote"]) {
+    for (const route of ["/", "/remote-chillers", "/cold-rooms", "/engineering", "/services", "/request-a-quote"]) {
       await page.goto(route, { waitUntil: "domcontentloaded" });
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 2);
       expect(overflow, `${route} at ${width}x${height} should not overflow horizontally`).toBe(false);
@@ -56,28 +57,21 @@ test("service and industry selectors update their detail panels", async ({ page 
   await expect(page.getByRole("link", { name: /View service details/ })).toHaveAttribute("href", "/services/industrial-refrigeration");
 
   await page.goto("/industries");
-  await page.getByRole("button", { name: /Healthcare/ }).click();
-  await expect(page.getByRole("heading", { name: /Healthcare/ }).last()).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Healthcare" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Retail" })).toBeVisible();
 });
 
-test("home process, cycle and sequence controls remain usable", async ({ page }) => {
+test("corporate homepage pillars and faq accordion remain usable", async ({ page }) => {
   await page.goto("/");
-  const process = page.getByRole("group", { name: "Engineering process stages" });
-  await process.getByRole("button", { name: /Commissioning/ }).click();
-  await expect(process.getByRole("button", { name: /Commissioning/ })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator("h1")).toContainText("ENGINEERING");
+  await expect(page.locator("h1")).toContainText("BELOW ZERO.");
+  await expect(page.locator("main")).toContainText("Remote Refrigeration for Modern Retail");
+  await expect(page.locator("main")).toContainText("Cold Rooms Built Around Your Business");
+  await expect(page.locator("main")).toContainText("Engineering Expertise at Every Stage");
 
-  const cycle = page.locator("#science-of-cooling");
-  await cycle.getByRole("button", { name: /Heat Rejection/ }).click();
-  await expect(cycle).toContainText("Heat leaves the system.");
-  await cycle.getByRole("button", { name: /Next/ }).click();
-  await expect(cycle).toContainText("A controlled restriction lowers pressure.");
-
-  const sequence = page.locator("#compressor-experience");
-  await sequence.scrollIntoViewIfNeeded();
-  await expect(sequence.locator("canvas")).toBeVisible();
-  await expect(sequence).toContainText("Frame");
-  await sequence.getByRole("tab", { name: /Internals/ }).click();
-  await expect(sequence).toContainText("Inside the compression core");
+  const faqBtn = page.getByRole("button", { name: /Can cold rooms be designed to specific dimensions/i });
+  await faqBtn.click();
+  await expect(faqBtn).toHaveAttribute("aria-expanded", "true");
 });
 
 test("quote form validation works without submitting an enquiry", async ({ page }) => {

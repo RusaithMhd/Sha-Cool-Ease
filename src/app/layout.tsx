@@ -1,66 +1,64 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { IBM_Plex_Mono, Manrope } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/config/site";
 import { buildOrganizationJsonLd } from "@/lib/seo";
-import { SmoothScrollProvider } from "@/components/animations/SmoothScrollProvider";
-import { CinematicLoader } from "@/components/layout/CinematicLoader";
 import { Navbar } from "@/components/navigation/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CookieBanner } from "@/components/layout/CookieBanner";
 
-const geistSans = Geist({
+const manrope = Manrope({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-geist-sans",
+  weight: ["200", "300", "400", "500", "600", "700", "800"],
+  variable: "--font-manrope",
   display: "swap",
 });
 
-const geistMono = Geist_Mono({
+const ibmPlexMono = IBM_Plex_Mono({
   subsets: ["latin"],
   weight: ["400", "500"],
-  variable: "--font-geist-mono",
+  variable: "--font-ibm-plex-mono",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.domain),
   title: {
-    default: "SHA CoolEase LTD - Engineering below zero | UK Refrigeration Engineering",
+    default: "SHA CoolEase LTD | Remote Chillers, Cold Rooms & Refrigeration Engineering",
     template: "%s | SHA CoolEase LTD",
   },
   description:
-    "Commercial and industrial refrigeration engineering, cold room solutions, installation and maintenance across the United Kingdom by SHA CoolEase LTD.",
+    "SHA CoolEase LTD provides remote chillers, cold rooms and commercial refrigeration engineering solutions, including system design, installation and commissioning across the UK.",
   keywords: [
-    "Refrigeration engineering UK",
-    "Commercial refrigeration",
-    "Industrial refrigeration engineering",
-    "Cold room installation",
-    "Refrigeration maintenance",
-    "Commercial cooling solutions",
+    "Remote chillers UK",
+    "Commercial cold rooms",
+    "Walk-in chillers and freezers",
+    "Commercial refrigeration engineering",
+    "Industrial refrigeration UK",
+    "Refrigeration installation and maintenance",
   ],
   openGraph: {
-    title: "SHA CoolEase LTD - Engineering below zero",
+    title: "SHA CoolEase LTD — Engineering Below Zero",
     description:
-      "Commercial and industrial refrigeration engineering designed around reliability, efficiency and performance.",
+      "Complete refrigeration solutions engineered for commercial and industrial businesses across the United Kingdom.",
     url: siteConfig.domain,
     siteName: siteConfig.brandName,
     locale: "en_GB",
     type: "website",
     images: [
       {
-        url: "/assets/images/hero/hero-refrigeration-compressor.webp",
-        width: 1920,
-        height: 1080,
-        alt: "SHA CoolEase LTD twin-screw industrial refrigeration compressor assembly",
+        url: "/assets/logo/hero/Sleek Graphite Refrigerated Display Cabinet.png",
+        width: 1774,
+        height: 887,
+        alt: "SHA CoolEase LTD front-facing graphite remote multideck chiller",
       },
     ],
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#082238",
-  colorScheme: "dark",
+  themeColor: "#FFFFFF",
+  colorScheme: "light",
 };
 
 export default function RootLayout({
@@ -73,7 +71,7 @@ export default function RootLayout({
   return (
     <html
       lang="en-GB"
-      className={`${geistSans.variable} ${geistMono.variable}`}
+      className={`${manrope.variable} ${ibmPlexMono.variable}`}
     >
       <body className="min-h-screen bg-pure text-ice antialiased">
         <script
@@ -83,18 +81,14 @@ export default function RootLayout({
 
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[120] focus:rounded-[8px] focus:border focus:border-ice focus:bg-pure focus:px-4 focus:py-2 focus:text-sm focus:text-ice"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[120] focus:rounded-[4px] focus:bg-brand-blue focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
         >
           Skip to main content
         </a>
 
-        <CinematicLoader />
-
-        <SmoothScrollProvider>
-          <Navbar />
-          <main id="main-content">{children}</main>
-          <Footer />
-        </SmoothScrollProvider>
+        <Navbar />
+        <main id="main-content">{children}</main>
+        <Footer />
 
         <CookieBanner />
       </body>

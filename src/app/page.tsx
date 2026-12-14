@@ -1,36 +1,37 @@
+import type { Metadata } from "next";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { CompressorScrollSection } from "@/components/sections/CompressorScrollSection";
-import { ServicesSection } from "@/components/sections/ServicesSection";
-import { EquipmentShowcaseSection } from "@/components/sections/EquipmentShowcaseSection";
-import { RefrigerationCycleSection } from "@/components/sections/RefrigerationCycleSection";
-import { AboutSection } from "@/components/sections/AboutSection";
+import {
+  ColdRoomsFeatureSection,
+  CompleteRangeAndServicesSection,
+  CoreSolutionsSection,
+  RemoteChillersFeatureSection,
+  WhyShaCoolEaseSection,
+} from "@/components/sections/CorporateHomeSections";
 import { IndustriesSection } from "@/components/sections/IndustriesSection";
-import { ProjectsSection } from "@/components/sections/ProjectsSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
-import { EfficiencyAndMaintenanceSection } from "@/components/sections/EfficiencyAndMaintenanceSection";
+import { ProjectsSection } from "@/components/sections/ProjectsSection";
+import { FaqSection } from "@/components/sections/FaqSection";
 import { ContactSection } from "@/components/sections/ContactSection";
-import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata = buildPageMetadata({
-  title: "Engineering Below Zero | SHA CoolEase LTD",
+export const metadata: Metadata = {
+  title: "SHA CoolEase LTD | Remote Chillers, Cold Rooms & Refrigeration Engineering",
   description:
-    "Precision commercial and industrial refrigeration engineering, cold room solutions, installation and maintenance across the United Kingdom.",
-  path: "/",
-});
+    "SHA CoolEase LTD provides remote chillers, cold rooms and commercial refrigeration engineering solutions, including system design, installation and commissioning across the UK.",
+};
 
 export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <CompressorScrollSection />
-      <ServicesSection />
-      <EquipmentShowcaseSection />
-      <RefrigerationCycleSection />
-      <AboutSection />
+      <CoreSolutionsSection />
+      <RemoteChillersFeatureSection />
+      <ColdRoomsFeatureSection />
+      <CompleteRangeAndServicesSection />
       <IndustriesSection />
-      <ProjectsSection />
       <ProcessSection />
-      <EfficiencyAndMaintenanceSection />
+      <ProjectsSection />
+      <WhyShaCoolEaseSection />
+      <FaqSection />
       <ContactSection />
     </>
   );
