@@ -20,6 +20,31 @@ Precision refrigeration engineering for commercial and industrial environments a
 
 ---
 
+## Project at a glance
+
+| Area | Details |
+| --- | --- |
+| Purpose | Commercial and industrial refrigeration service discovery and enquiry experience |
+| Stack | Next.js 16, React 19, TypeScript, Tailwind CSS 4, GSAP, Lenis and Three.js/R3F |
+| Code | App Router, shared components, configuration, content, hooks and utilities under `src/` |
+| Validation | ESLint, TypeScript checks and Playwright are configured; results must be verified |
+
+**Deployment status:** the company website is linked below, but production rendering was not established during the portfolio review. Validate the deployed site and all enquiry actions before treating it as a working live demo.
+
+### Quick development
+
+Use a supported Node.js release compatible with the lockfile and Next.js 16. Review the existing environment template without copying any real credentials into the repository.
+
+```bash
+npm ci
+npm run dev
+npm run lint
+npm run typecheck
+npm run build
+```
+
+Run `npm run test:e2e` in an appropriately configured Playwright environment. Validate responsive layouts, keyboard interaction and reduced-motion fallbacks. The detailed documentation below remains the source for design intent, asset requirements and pre-launch checks.
+
 ## Overview
 
 SHA CoolEase is an immersive, engineering-led corporate website for **SHA CoolEase Ltd**, specialising in commercial and industrial refrigeration, chiller and freezer rooms, monoblock systems, installation, commissioning and maintenance across the United Kingdom.
